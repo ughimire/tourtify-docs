@@ -69,6 +69,7 @@ On a trip booking's page, **Services sold** lists the sales attached to it, with
 - Each expense is **Waiting for approval**, **Approved**, **Not approved** or **Paid back**. Managers **Approve**, **Reject** or **Mark as paid back**.
 - Link an expense to a departure to see what each trip really cost.
 - **Give a float** hands a guide cash for a trip. Expenses paid from it are taken off; **Settle the float** when they're back, with what's left to return or to pay back.
+- Choose **Cash taken from** (people who manage money) and the float's cash leaves that account the day it's given. At settlement, what comes back goes into the same account and an overspend paid to the guide comes out of it. A float only moves your own cash: what counts as money out is the expenses paid from it, so nothing is counted twice.
 - **Regular payments** record rent, salaries or subscriptions weekly, monthly or yearly from an account, with skip and pause.
 
 ## Reports and exports
@@ -129,6 +130,20 @@ No. It's a clear record of the money that comes in and goes out, with profit and
 ### Will trip bookings be counted twice?
 
 No. Trip booking payments are read from your bookings and shown in the right account. A service sale attached to a booking is a separate sale for a separate service.
+
+### Do I need Point of sale as well?
+
+Only if you sell at a counter. [Point of sale](./point-of-sale) is the till: walk-in sales of today's departures and shop items, cash drawers and Z-reports. Income & expenses is the back office: services you resell, expenses, accounts and profit and loss. They share one set of books. Cash taken at the till lands in your cash account, card machine payments in **Online payments**, and shop items sold at the desk show as **Desk sales** in the Overview and in profit and loss. When a cashier takes cash out of the drawer for an expense or the bank, it is recorded here too. Sell resold tickets (bus, flights, vehicle hire) as a service sale here, not at the till, so the supplier's cost and your commission are kept.
+
+### Are staff pay, supplier bills and agent commission included?
+
+Yes. Money paid in other plugins comes into your books automatically, read-only, without entering it twice:
+
+- **Team pay:** each person marked paid, and Trekking crew pay recorded on its own.
+- **Suppliers:** each payment on a supplier bill. Credit notes and payments still planned in a draft pay run aren't money yet, so they wait.
+- **Agents:** commission you paid out to an agent. Commission an agent kept from a booking was never your money, so it isn't counted.
+
+Each payment goes to an account by how it was paid: cash to your cash account, a bank transfer or cheque to your bank account. They show in the money book, as money out on the Overview and as their own lines in profit and loss. People who can see the money but not everyone's pay see the team pay amounts without names. Record a supplier's invoice either in Suppliers or as an expense here, not both, or it is counted twice.
 
 ### Why is an air ticket fare not counted as my income?
 

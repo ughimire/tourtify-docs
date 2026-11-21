@@ -60,6 +60,14 @@ Select **Open the till**.
 
 Use **Cash in** and **Cash out** for money that isn't a sale, such as a float top-up or a bank drop.
 
+With [Income & expenses](./income-and-expenses) on, **Cash out** also asks where the cash went:
+
+- **Kept in the business**: moved to the safe or another drawer. Your books don't change.
+- **Spent on something**: pick a category (fuel, park fees…). It is recorded as an expense paid from your cash account, so it appears once in profit and loss.
+- **Taken to the bank**: pick the bank account. It is recorded as money moved from your cash account to the bank.
+
+The Z-report shows which cash-outs were expenses and which were banked.
+
 **Offline**
 
 The till shows **Online** or **Offline**. Sales rung up while offline are priced on the device and queued under **Queued sales**; they're sent as soon as there is a connection and checked again when they sync. Promo codes and extras need a connection to price.
