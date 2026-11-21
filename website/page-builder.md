@@ -60,8 +60,9 @@ Entrance animations only play for visitors who haven't asked their device for le
 
 - Changes **save automatically** as a draft a moment after you make them (⌘S saves at once). The top bar always says whether you're looking at the live website or an unpublished draft.
 - Offline? Keep working: changes are kept and saved when the connection is back. If a teammate (or another tab) changed the same page or site styles meanwhile, the editor tells you and lets you load their version or keep yours; nothing is overwritten silently.
+- **Checks with a one-click fix**: a second main heading (H1) on the page, such as a second page header (**Make it a smaller heading**), and spacing set for computers that leaves too little room on a phone (**Use smaller spacing on phones**, which changes phones only). They show on the selected element and before publishing.
 - **Publish** shows what goes live first: elements added, edited, moved and removed by name, and which site styles changed. Publish now, or **Schedule** a date and time (the draft goes live as it is then; the schedule can be cancelled). **Copy preview link** gives a colleague a link to the draft that works for 7 days without signing in. On a page with site style changes, both go live together.
-- **History** › **This session** lists every change since you opened the editor: click one to go back to it. **Published versions** keeps the last 30 published versions of the page and of the site styles; **Load** puts one into the draft.
+- **History** › **This session** lists every change since you opened the editor: click one to go back to it. Undo and redo survive a reload of the editor (kept in this browser for the page you're editing, until you publish or load a version). **Published versions** keeps the last 30 published versions of the page and of the site styles; **Load** puts one into the draft.
 
 ## Keyboard shortcuts
 
@@ -88,6 +89,10 @@ Entrance animations only play for visitors who haven't asked their device for le
 
 Templates and library blocks never invent facts: numbers, quotes and people start empty (or as placeholders you replace) and empty widgets stay hidden from visitors.
 
+## Choose your home page
+
+Your home page is designed in the editor (**Home page**). To show another page at your website's main address instead, go to **Website › Pages**, open a published page's **⋯** menu and choose **Set as home page**. Its own address then takes visitors to the home page, and the sitemap lists it once. Choosing another page makes the previous one a normal page again; **Use the home page from the site editor** (or **Show this design as the home page** in the editor) puts the designed home page back. If the chosen page is unpublished or moved to the Trash, the designed home page shows again by itself.
+
 ## Widget library
 
 | Group | Widgets |
@@ -105,7 +110,17 @@ Templates and library blocks never invent facts: numbers, quotes and people star
 
 \* Premium: included in the Growth and Scale plans (shown with a lock on Starter). After a downgrade, premium widgets already on a page stay saved but aren't shown on the website until you upgrade again.
 
-Widgets with live data (tours, departures, booking, reviews, vouchers, passes, rentals, blog, menus) always show what's current.
+Widgets with live data (tours, departures, booking, reviews, vouchers, passes, rentals, blog, menus, social feed) always show what's current.
+
+### Social feed
+
+**Social feed** (Trust & social proof, on every plan) shows your latest **Instagram** posts, **Facebook Page** posts or **YouTube** videos, or up to 24 photos you pick from the media library. Choose the number of posts (3–24), a grid, carousel or mosaic layout, columns for computers, tablets and phones, the profile header (picture, name, @handle, post and follower counts), captions and the Follow button.
+
+- **Connect once** in **Website › Social feed** (with the Social media plugin on, in **Marketing › Social › Accounts**). Only the posts are read: nothing is posted for you. A YouTube channel needs no connection: type its address (youtube.com/@name) in the widget.
+- **Instagram needs a Business or Creator account linked to a Facebook Page.** Meta closed the API for personal Instagram accounts in December 2024; switching is free in the Instagram app (Settings › Account type and tools).
+- **Fast and private:** Tourtify fetches the posts every two hours and serves copies of the pictures from your own website. Visitors' browsers never load Instagram, Facebook or YouTube code, so the page stays fast and needs no cookie consent for the feed.
+- **When something breaks** (a password change, an expired connection) your website keeps showing the last posts it fetched, and **Website › Social feed**, the widget's settings and **Website health** say what to fix. On the live site an empty feed shows nothing; in the editor you see sample tiles with what to do.
+- **X (Twitter) and TikTok** can't be shown as feeds (X charges for reading posts; TikTok only allows it to approved apps). Link to them with the **Social icons** widget.
 
 ### Embeds and custom HTML
 

@@ -1,23 +1,23 @@
 ---
-title: Payments in Latin America
-description: Take cards, Pix, boleto, OXXO, PSE and cash vouchers through Mercado Pago, with seats held while a voucher is paid.
+title: Payments in Latin America (Mercado Pago and Getnet)
+description: Take cards, Pix, boleto, OXXO, PSE and cash vouchers through Mercado Pago or Getnet, paid into your own account, with seats held while a voucher is paid.
 ---
 
 # Payments in Latin America <Badge type="info" text="All plans" />
 
-Mercado Pago lets travellers in Brazil, Mexico, Argentina, Colombia, Chile, Peru and Uruguay pay the way they're used to, including cash vouchers paid at a shop or bank after checkout. Money goes into your own Mercado Pago account.
+Mercado Pago lets travellers in Brazil, Mexico, Argentina, Colombia, Chile, Peru and Uruguay pay the way they're used to, including cash vouchers paid at a shop or bank after checkout. Getnet (Santander) takes cards, Pix and local methods in Argentina, Brazil, Chile, Mexico and Spain. Money goes into your own provider account.
 
 ::: info At a glance
 - **Plan:** Starter, Growth and Scale
 - **Category:** Payment providers
-- **Where:** Plugins › Mercado Pago, and Settings › Payments & tax › Payments
+- **Where:** Plugins › Mercado Pago or Getnet, and Settings › Payments & tax › Payments
 :::
 
 ## Turn it on
 
 1. Go to **Plugins** in the console.
-2. Find **Mercado Pago** and flip its switch on.
-3. Then connect it in **Settings › Payments & tax › Payments**: choose **Add a provider**, pick **Mercado Pago**, choose a **Mode**, paste your access token and choose **Check and connect**.
+2. Find **Mercado Pago** or **Getnet** and flip its switch on.
+3. Then connect it in **Settings › Payments & tax › Payments**: choose **Add a provider**, pick it, choose a **Mode**, paste your keys and choose **Check and connect**.
 4. Set up the webhook (below) and choose **Save webhook**.
 
 ## Mercado Pago
@@ -44,9 +44,36 @@ Mercado Pago is told the webhook URL on every payment. Add it under Webhooks too
 
 **Saved cards:** not supported. Balances are paid from the reminder link.
 
+## Getnet
+
+**What it accepts:** cards, Pix and the local payment methods switched on in your Getnet Web Checkout, such as boleto in Brazil and Multibanco.
+
+**Countries and currencies:** Argentina, Brazil, Chile, Mexico and Spain; ARS, BRL, CLP, MXN and EUR, as your Getnet account allows.
+
+**What you enter when connecting**
+
+| Field | Where to find it |
+|---|---|
+| **Client ID** | From Getnet when your Web Checkout is set up. The homologation (test) environment has a different pair. |
+| **Client secret** | Issued with the client ID. |
+
+**Webhook (required):** Getnet confirms payments only through its notifications, so set this up before you take bookings.
+
+1. In your Getnet Web Checkout technical configuration, set the callback URL to the **Webhook URL** shown in Tourtify.
+2. Choose a user and password for its notifications.
+3. Enter the same values in **Webhook user** and **Webhook password** in the Getnet plugin's drawer and select **Save**.
+
+Each notification only triggers a check: Tourtify reads the payment from Getnet before the booking is confirmed.
+
+**Pix, boleto and Multibanco** are paid after checkout. The seats stay held until Getnet reports the payment, then the booking confirms.
+
+**Refunds:** made in your Getnet portal. Refund the traveller there, then choose **I refunded it in the provider's dashboard** on the booking.
+
+**Saved cards:** not supported.
+
 ## Seats held while a voucher is paid
 
-With a voucher such as boleto or OXXO, the traveller finishes checkout first and pays at a shop or bank afterwards. Tourtify keeps their seats while the voucher is open and confirms the booking when Mercado Pago reports the money.
+With a Mercado Pago voucher such as boleto or OXXO, the traveller finishes checkout first and pays at a shop or bank afterwards. Tourtify keeps their seats while the voucher is open and confirms the booking when Mercado Pago reports the money.
 
 - A voucher is valid for up to 3 days, and never later than the day before the trip.
 - When there isn't enough time for a voucher to be paid and clear before the trip, vouchers are left out and only instant methods are offered.
@@ -56,7 +83,7 @@ With a voucher such as boleto or OXXO, the traveller finishes checkout first and
 
 - Mercado Pago sometimes reviews a payment before approving it. The booking waits while it does; Mercado Pago usually decides within two days.
 - Mercado Pago only calls public https addresses, so webhooks don't reach a local test server.
-- Turning the plugin off means travellers can't pay with Mercado Pago. Your connected account is kept.
+- Turning a plugin off means travellers can't pay with it. Your connected account is kept.
 - Only the business owner can connect or change payment accounts.
 
 ## Related

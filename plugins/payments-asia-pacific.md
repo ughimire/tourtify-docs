@@ -1,6 +1,6 @@
 ---
-title: Payments in Asia Pacific
-description: Take payments in Southeast Asia and Japan through Xendit, PayMongo, Opn Payments (Omise) and KOMOJU, paid into your own account.
+title: Payments in Asia Pacific (Xendit, Midtrans, PayMongo, Omise, Red Dot, KOMOJU)
+description: Take e-wallet, QR, bank and card payments in Southeast Asia and Japan through Xendit, Midtrans, PayMongo, Opn, Red Dot Payment and KOMOJU accounts.
 ---
 
 # Payments in Asia Pacific <Badge type="info" text="All plans" />
@@ -10,7 +10,7 @@ These providers offer the e-wallets, QR payments, bank apps and convenience-stor
 ::: info At a glance
 - **Plan:** Starter, Growth and Scale
 - **Category:** Payment providers
-- **Where:** Plugins › Xendit, PayMongo, Opn Payments (Omise) or KOMOJU, and Settings › Payments & tax › Payments
+- **Where:** Plugins › Xendit, Midtrans, PayMongo, Opn Payments (Omise), Red Dot Payment or KOMOJU, and Settings › Payments & tax › Payments
 :::
 
 ## Turn it on
@@ -18,7 +18,7 @@ These providers offer the e-wallets, QR payments, bank apps and convenience-stor
 1. Go to **Plugins** in the console.
 2. Find the provider and flip its switch on.
 3. Then connect it in **Settings › Payments & tax › Payments**: choose **Add a provider**, pick it, choose a **Mode**, paste your secret key and choose **Check and connect**.
-4. Set up the webhook (below) and choose **Save webhook**.
+4. Set up the webhook where the provider needs one (below) and choose **Save webhook**. Midtrans and Red Dot Payment need nothing set up.
 
 See [Payment providers](./payment-providers#how-to-connect-a-provider) for the common steps.
 
@@ -40,6 +40,28 @@ See [Payment providers](./payment-providers#how-to-connect-a-provider) for the c
 2. Copy the verification token from that page into **Callback verification token** in Tourtify.
 
 **Refunds:** made from Tourtify.
+
+## Midtrans
+
+**What it accepts:** cards, GoPay, ShopeePay, QRIS, bank transfers (virtual accounts) and counter payments at Indomaret or Alfamart, on Midtrans's payment page (Snap).
+
+**Country and currency:** Indonesia; IDR only. Midtrans appears at checkout only for tours priced in rupiah.
+
+**What you enter when connecting**
+
+| Field | Where to find it |
+|---|---|
+| **Server key** | Midtrans Dashboard › Settings › Access keys (SB-Mid-server-… for sandbox, Mid-server-… for production). |
+
+**Payment notifications:** nothing to set up in Midtrans. Tourtify sends its notification address with every payment, and every notification is checked with Midtrans before the booking is confirmed.
+
+**Seats held while a transfer or counter payment is made:** virtual account transfers and Indomaret or Alfamart payments are paid after checkout. Tourtify keeps the seats while Midtrans reports the payment as pending and confirms the booking when the money arrives.
+
+**Refunds:** card and e-wallet payments are refunded from Tourtify, with these limits set by Midtrans:
+
+- A card payment settles about a day after it's made. Until then it can only be refunded in full.
+- ShopeePay and OVO payments can only be refunded in full.
+- Bank transfer and convenience-store payments can't be refunded automatically. Pay the traveller back by bank transfer, then choose **I refunded it in the provider's dashboard** on the booking.
 
 ## PayMongo
 
@@ -85,6 +107,23 @@ Open it from **Plugins** › PayMongo › **Configure**.
 Opn's payment page doesn't send the traveller back to your website. The webhook, together with Tourtify's regular check, confirms the booking within moments and the confirmation email follows.
 :::
 
+## Red Dot Payment
+
+**What it accepts:** cards, on Red Dot Payment's (RDP) secure payment page.
+
+**Countries and currencies:** Singapore, Indonesia, Thailand and Malaysia; SGD, IDR, THB, MYR or USD.
+
+**What you enter when connecting**
+
+| Field | Where to find it |
+|---|---|
+| **Merchant ID (MID)** | Your Red Dot Payment welcome email or merchant portal. |
+| **Secret key** | The secret key RDP issued for this MID. The test environment has a different one. |
+
+**Payment notifications:** nothing to set up. Tourtify gives RDP its notification address with every payment and confirms each payment by asking RDP for it.
+
+**Refunds:** made in your RDP merchant portal. Refund the traveller there, then choose **I refunded it in the provider's dashboard** on the booking.
+
 ## KOMOJU
 
 **What it accepts:** cards, PayPay, konbini (convenience-store) payments, Pay-easy, bank transfer, LINE Pay, Merpay, Rakuten Pay, au PAY and Paidy.
@@ -102,6 +141,10 @@ Opn's payment page doesn't send the traveller back to your website. The webhook,
 **Seats held while a konbini payment is made:** konbini, Pay-easy and bank transfer are paid after checkout. Tourtify keeps the seats until the payment deadline (up to 3 days, never later than the day before the trip) and confirms the booking when the money arrives. If the slip runs out, the seats go back on sale. When the trip is too close, only on-the-spot methods are offered.
 
 **Refunds:** card and wallet payments are refunded from Tourtify. Konbini, Pay-easy and bank transfer payments can't be refunded automatically, because KOMOJU needs the traveller's bank account: create a refund request in KOMOJU (or pay it back another way) and record the refund as made outside Tourtify.
+
+::: tip Card acquiring through your bank
+Many banks in the region provide card payments through Cybersource. If yours does, connect it with the [Cybersource](./payments-europe-north-america#cybersource) plugin.
+:::
 
 ## Saved cards
 

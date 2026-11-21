@@ -1,6 +1,6 @@
 ---
 title: Plugins
-description: Switch on payments, discounts, the inbox, campaigns, OTA channels, point of sale, accounting sync and 60+ more features from the Plugins page in the Tourtify console.
+description: Switch on payments, discounts, the inbox, campaigns, OTA channels, point of sale, accounting sync and 80+ more features from the Plugins page in the Tourtify console.
 ---
 
 # Plugins
@@ -147,6 +147,12 @@ The categories match the filter tabs on the Plugins page.
 | [PayMongo](./payments-asia-pacific#paymongo) | <Badge type="info" text="All plans" /> | Accept cards, GCash, Maya, GrabPay, QR Ph, online banking and BillEase from travellers in the Philippines, paid into your own PayMongo account |
 | [Opn Payments (Omise)](./payments-asia-pacific#opn-payments-omise) | <Badge type="info" text="All plans" /> | Accept cards, PromptPay, TrueMoney, Thai mobile banking, Rabbit LINE Pay, ShopeePay and more from travellers in Thailand, Malaysia and Singapore, paid into your own Opn Payments account |
 | [Tap Payments](./payments-middle-east-turkey#tap-payments) | <Badge type="info" text="All plans" /> | Accept cards, mada, KNET, BENEFIT, Apple Pay, STC Pay and buy-now-pay-later (Tabby, Tamara) from travellers in Saudi Arabia, the UAE, Kuwait, Bahrain, Qatar, Oman and Egypt, paid into your own Tap account |
+| [Revolut Business](./payments-europe-north-america#revolut-business) | <Badge type="info" text="All plans" /> | Accept cards, Apple Pay, Google Pay and Revolut Pay from travellers in the UK, Europe and the US, paid into your own Revolut Business account |
+| [Authorize.Net](./payments-europe-north-america#authorize-net) | <Badge type="info" text="All plans" /> | Accept cards on Authorize.Net’s secure payment page, paid into your own merchant account in the US or Canada |
+| [Cybersource](./payments-europe-north-america#cybersource) | <Badge type="info" text="All plans" /> | Accept Visa, Mastercard, Amex and other cards on Cybersource’s secure page, used by many banks in Asia, paid into your own merchant account |
+| [Midtrans](./payments-asia-pacific#midtrans) | <Badge type="info" text="All plans" /> | Accept cards, GoPay, ShopeePay, QRIS, virtual account transfers and Indomaret or Alfamart payments from travellers in Indonesia, paid into your own Midtrans account |
+| [Red Dot Payment](./payments-asia-pacific#red-dot-payment) | <Badge type="info" text="All plans" /> | Accept cards from travellers in Singapore, Indonesia, Thailand or Malaysia, paid into your own RDP account |
+| [Getnet](./payments-latin-america#getnet) | <Badge type="info" text="All plans" /> | Accept cards, Pix and local payment methods from travellers in Argentina, Brazil, Chile, Mexico and Spain, paid into your own Getnet account |
 
 ### Sales
 
@@ -164,6 +170,8 @@ The categories match the filter tabs on the Plugins page.
 | [External booking links](./external-booking-links) | <Badge type="tip" text="Growth+" /> | For trips you sell elsewhere (Viator, GetYourGuide, a partner or your old system): show the tour on your website and send travellers to that booking page with one button |
 | [Hotel rooms](./hotel-booking) | <Badge type="tip" text="Growth+" /> | Add hotel rooms to your tour packages so travellers book accommodation and the tour in one checkout |
 | [Travel insurance](./travel-insurance) | <Badge type="tip" text="Growth+" /> | Offer cancellation and travel cover at checkout from a licensed insurer, priced for each trip and traveller |
+| [Online contracts](./contracts) | <Badge type="tip" text="Growth+" /> | Send agreements to agents, suppliers, guides and groups to sign on any phone, from your templates or a PDF, with the signed PDF and a full signing record |
+| [Trip planner](./trip-planner) | <Badge type="tip" text="Growth+" /> | Sell multi-day packages built from your tours with one price and one payment, and let “Plan my trip” suggest tours that fit dates, group and budget |
 
 ### Marketing
 
@@ -174,6 +182,10 @@ The categories match the filter tabs on the Plugins page.
 | [Email campaigns](./campaigns) | <Badge type="tip" text="Growth+" /> | Send newsletters and offers to your travellers without Mailchimp: a mailing list built from your bookings, enquiries and website sign-ups with a consent record for each person, audience segments, a drag-free block editor with your tours and live prices, scheduling, and reports down to the bookings each campaign brought in |
 | [Meta Pixel](./meta-pixel) | <Badge type="info" text="All plans" /> | Measure and optimise Facebook & Instagram ads: tour views, checkouts started, payment info added and bookings, with their value |
 | [Google Analytics 4](./google-analytics) | <Badge type="info" text="All plans" /> | Measure visits and bookings with GA4: tour viewed, checkout started, payment method chosen and booking purchased, with its value |
+| [Microsoft Clarity](./microsoft-clarity) | <Badge type="info" text="All plans" /> | See where visitors tap, scroll and get stuck with free heatmaps and visit recordings, loaded only after they accept analytics cookies |
+| [Social media](./social-media) | <Badge type="tip" text="Growth+" /> | Connect Facebook, Instagram, Google Business Profile and more: schedule posts, answer comments and messages in the Inbox and see which network brings bookings |
+| [Guest surveys](./guest-surveys) | <Badge type="info" text="All plans" /> | One short private survey after the trip: low scores alert your team, happy travellers are asked for a public review, and you see your Net Promoter Score |
+| [Repeat-guest rewards](./repeat-guest-rewards) | <Badge type="tip" text="Growth+" /> | Thank past guests with a personal discount code for their next booking and see how many bookings come back |
 
 ### Operations
 
@@ -187,6 +199,9 @@ The categories match the filter tabs on the Plugins page.
 | [Tour guides](./tour-guides) | <Badge type="tip" text="Growth+" /> | Create guide profiles and assign them to departures |
 | [Resources & tasks](./resources-and-scheduling) | <Badge type="info" text="All plans" /> | Assign vehicles, boats, equipment and venues to departures without double-booking them |
 | [Trekking & expeditions](./trekking) | <Badge type="tip" text="Growth+" /> | Run treks properly: permits and fees per traveller worked out from their nationality, document checks, the permit checklist and agency submission sheet, crew with licences, porter loads and wages, teahouse nights, an emergency plan for the crew, daily check-ins from the trail and an incident and evacuation log |
+| [Document library](./document-library) | <Badge type="tip" text="Growth+" /> | Licences, insurance policies, procedures and staff certificates in one private library, with folder access, earlier versions kept and emails before anything expires |
+| [Fleet maintenance](./fleet-maintenance) | <Badge type="tip" text="Growth+" /> | Odometer readings, fuel and services for every vehicle and boat, logged from drivers’ phones, with an email before a service is due |
+| [Team pay](./team-pay) | <Badge type="tip" text="Growth+" /> | What each person is owed for a pay period from guide pay, trek crew pay, approved hours and tips, marked paid and exported as CSV for payroll |
 
 ### Accounting
 
@@ -194,6 +209,8 @@ The categories match the filter tabs on the Plugins page.
 |---|---|---|
 | [Invoices & tax receipts](./invoices) | <Badge type="info" text="All plans" /> | A numbered invoice for every booking, with your legal name and tax ID, emailed to the traveller as a PDF |
 | [Costs & profit](./costs-and-profit) | <Badge type="tip" text="Growth+" /> | Record what each departure costs: drivers, hotels, park fees, meals |
+| [Income & expenses](./income-and-expenses) | <Badge type="info" text="All plans" /> | Record ticket, vehicle, hotel and permit sales with their cost or commission, take part payments, keep cash and bank accounts, and see what came in, went out and is left each month |
+| [OTA payout matching](./ota-payout-matching) | <Badge type="tip" text="Growth+" /> | Upload payout files from Viator, GetYourGuide, Klook or any reseller and see each line matched to its booking, with wrong amounts, missing bookings and double payments |
 | [Xero](./accounting-sync#xero) | <Badge type="tip" text="Growth+" /> | Sends every sale, payment, refund and credit note to Xero as it happens, booked to the accounts and tax rates you choose |
 | [Zoho Books](./accounting-sync#zoho-books) | <Badge type="tip" text="Growth+" /> | Sends every sale, payment, refund and credit note to Zoho Books as it happens, booked to the accounts and taxes you choose, in your Zoho data centre (India, EU, US, Australia and more) |
 | [Sage Accounting](./accounting-sync#sage-accounting) | <Badge type="tip" text="Growth+" /> | Sends every sale, payment, refund and credit note to Sage Business Cloud Accounting as it happens, booked to the ledger accounts, bank accounts and VAT rates you choose |
@@ -208,6 +225,7 @@ The categories match the filter tabs on the Plugins page.
 | [WhatsApp](./whatsapp-button) | <Badge type="info" text="All plans" /> | Everything on WhatsApp in one place (Notifications & templates: Growth) |
 | [SMS notifications](./sms-notifications) | <Badge type="tip" text="Growth+" /> | Booking confirmations, trip and balance reminders, cancellations and after-trip review requests by text message, from your own Twilio or Sparrow SMS account, in your own words |
 | [Inbox](./inbox) | <Badge type="tip" text="Growth+" /> | Every customer conversation in one shared inbox: emails, WhatsApp messages, texts, website chat and enquiries, next to the customer’s bookings and balance |
+| [Live chat widget](./live-chat) | <Badge type="info" text="All plans" /> | Chat live with website visitors through your own Tawk.to, Crisp or Tidio account, loaded only once visitors accept preference cookies |
 
 ### Distribution
 
@@ -224,6 +242,8 @@ The categories match the filter tabs on the Plugins page.
 | [AI assistant](./ai-assistant) | <Badge type="info" text="All plans" /> | Draft replies to enquiries and reviews, and write tour descriptions, highlights and SEO text from your own tour details, in your voice and the traveller’s language; drafts wait for you to check them (Your own Anthropic key: Scale) |
 | [White label](./white-label) | <Badge type="warning" text="Scale" /> | Remove every “powered by Tourtify” mention from your website, emails, PDFs and proposals, so travellers only ever see your brand |
 | [Currency switcher](./currency-switcher) | <Badge type="tip" text="Growth+" /> | Let travellers pay in their own currency |
+| [Multilingual website](./multilingual) | <Badge type="info" text="All plans" /> | Offer your website in up to 10 more languages, with translated tours, pages and menus, a language switcher and a page per language for search engines |
+| [Mega menus](./mega-menus) | <Badge type="info" text="All plans" /> | Open header menu items as full-width panels with destinations grouped by region, photos, short descriptions and a featured tour |
 
 ### Integrations
 

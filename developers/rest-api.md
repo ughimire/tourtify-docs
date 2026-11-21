@@ -1,24 +1,53 @@
 ---
-title: REST API
-description: The status of Tourtify's public REST API, what it will cover, and how to integrate today using webhooks and exports.
+title: REST API reference for tour operators
+description: Tourtify's REST API v1 - API keys with scopes, tours and live availability, quotes, and reading, creating and cancelling bookings. OpenAPI included.
 ---
 
-# REST API <Badge type="info" text="Planned" />
+# REST API <Badge type="warning" text="Scale" />
 
-A public REST API with per-business **API keys** and an **OpenAPI** description is on the Tourtify roadmap for the Scale plan. It will cover reading tours, departures and availability, and reading and creating bookings, so you can build custom front ends, connect resellers and sync with back-office systems.
+The REST API (v1) lets your own systems read your tours and live availability, price a booking and create, read or cancel bookings. It comes with the [Public API plugin](/plugins/public-api) on the Scale plan. For changes as they happen, pair it with [webhooks](./webhooks).
 
-## Integrate today
+## Authentication
 
-You don't need to wait for the API for most integrations:
+Create an API key in your console under **Settings › Developers** and choose its scopes. Send it as a bearer token:
 
-| Goal | Use today |
+```http
+Authorization: Bearer YOUR_API_KEY
+```
+
+| Scope | What it allows |
 |---|---|
-| Push new bookings to a CRM, accounting or spreadsheet | [Webhooks](./webhooks) — with Zapier, Make or n8n if you prefer no code |
-| Notify a team chat about enquiries | `lead.created` webhook into Slack or Microsoft Teams via your automation tool |
-| Reporting and BI | CSV exports from **Reports** and **Bookings** |
-| Ad and analytics attribution | [GA4](/plugins/google-analytics) and [Meta Pixel](/plugins/meta-pixel) with server-side purchase events |
-| Sell on OTAs or partner sites | [External booking links](/plugins/external-booking-links) |
+| `catalog:read` | Read tours, a single tour, live availability, and price a booking (quotes) |
+| `bookings:read` | List bookings and read one by reference |
+| `bookings:write` | Create bookings and cancel them |
 
-## Early access
+## Endpoints
 
-If you are an operator on Scale or a partner building an integration, [contact us](/help/support) to join the early-access programme. Tell us what you want to build so we can prioritise the endpoints you need.
+All paths are under `https://app.tourtify.com/api/v1`.
+
+| Method | Path | Scope | What it does |
+|---|---|---|---|
+| `GET` | `/tours` | `catalog:read` | Your published tours |
+| `GET` | `/tours/{id}` | `catalog:read` | One tour |
+| `GET` | `/availability` | `catalog:read` | Live departures and seats |
+| `POST` | `/quotes` | `catalog:read` | Price a booking before you create it |
+| `GET` | `/bookings` | `bookings:read` | Bookings, newest first; filter with `updated_since` and `status` |
+| `GET` | `/bookings/{reference}` | `bookings:read` | One booking |
+| `POST` | `/bookings` | `bookings:write` | Create a booking |
+| `POST` | `/bookings/{reference}/cancel` | `bookings:write` | Cancel a booking, with a reason |
+
+The full, machine-readable description is the OpenAPI document at [`/api/v1/openapi.json`](https://app.tourtify.com/api/v1/openapi.json): import it into Postman, Insomnia or a code generator.
+
+## Good to know
+
+- **Pagination:** lists return 50 items a page by default and up to 100.
+- **Retries are safe:** send an `Idempotency-Key` header on `POST` requests; repeating a request with the same key returns the first result instead of creating a second booking.
+- **Keeping another system in sync:** poll `/bookings?updated_since=…` for changes, or use [webhooks](./webhooks) to be told the moment something happens.
+- **Errors** use the `application/problem+json` format, with a clear message for each problem.
+- **Only what's live:** unpublished tours are never returned, and no new bookings are taken while the business is paused.
+
+## Related
+
+- [Public API plugin](/plugins/public-api): switching it on, keys and scopes
+- [Webhooks](./webhooks) and [verifying signatures](./verify-signatures)
+- [Data model](./data-model)

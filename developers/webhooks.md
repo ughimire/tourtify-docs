@@ -13,7 +13,8 @@ Tourtify sends an HTTP `POST` with a JSON body to each of your endpoints when so
 |---|---|
 | `booking.created` | A booking is created and is awaiting payment |
 | `booking.confirmed` | A booking is confirmed (paid, deposit paid, or confirmed by staff) |
-| `booking.fully_paid` | The booking's balance reaches zero |
+| `booking.fully_paid` | Nothing more is owed on the booking: paid in full at checkout (card, gift voucher, a bank transfer that arrived in full, or entered by staff as paid), or the last of a deposit, part payment or pay-later balance was paid. A booking paid in full at checkout gets it right after `booking.confirmed`; a booking whose price goes up and is then paid again gets it again |
+| `payment.received` | Money came in: a deposit, part payment, instalment, balance or full payment online, a payment your team recorded (cash, bank transfer…), a bank-statement match or a till sale. One event per payment, with `payment.amount_minor`, `currency`, `method` (`online`, or `cash`, `bank_transfer`… as recorded), `gateway`, `purpose` (`deposit`, `balance`, `full`… for online payments), `booking_reference` and `received_at`. Gift voucher and pass redemptions move no money and send none |
 | `booking.cancelled` | A booking is cancelled |
 | `booking.expired` | A checkout expired unpaid and its seats were released |
 | `refund.succeeded` | A refund was sent to the traveller |
@@ -86,6 +87,25 @@ Headers follow the [Standard Webhooks](https://www.standardwebhooks.com/) specif
 | `account` | string | The business the event belongs to (its Tourtify address, e.g. `himalayan-trails`) |
 | `test` | boolean | Present and `true` only for events sent with **Send test event** |
 | `data` | object | Event data. Booking events include `booking_id` and a `booking` summary (tour, departure, travellers, total, paid and balance, as at sending); `lead.created` includes `lead_id` and a `lead` object |
+
+### `payment.received`
+
+```json
+{
+  "type": "payment.received",
+  "data": {
+    "booking_id": "0190…",
+    "transaction_id": "0193…",
+    "payment": {
+      "id": "0193…", "amount_minor": 16000, "currency": "USD", "method": "online", "gateway": "stripe",
+      "purpose": "deposit", "booking_reference": "TT-7K2Q9M", "gateway_txn_id": "pi_…", "received_at": "2026-11-20T08:01:34+00:00"
+    },
+    "booking": { "reference": "TT-7K2Q9M", "paid": { "amount_minor": 16000, "currency": "USD" }, "…": "…" }
+  }
+}
+```
+
+The OpenAPI document (`/api/v1/openapi.json`) lists every webhook event under `webhooks`.
 
 ### `lead.created`
 

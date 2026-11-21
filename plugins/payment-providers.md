@@ -23,13 +23,19 @@ Travellers pay you directly. Money goes straight into your own provider account:
 | Khalti | Nepal; NPR | Khalti wallet, mobile banking, cards | [Khalti](./khalti) |
 | eSewa | Nepal; NPR | eSewa wallet, linked bank accounts | [South Asia](./payments-south-asia#esewa) |
 | Fonepay | Nepal; NPR | Mobile banking apps, cards | [South Asia](./payments-south-asia#fonepay) |
-| Mollie | Europe; EUR, GBP, USD, CHF, SEK, NOK, DKK, PLN, CZK, HUF, RON, BGN, ISK, AUD, CAD, NZD, HKD, SGD, JPY, ZAR | Cards, iDEAL, Bancontact, SEPA, Klarna and more | [Europe and North America](./payments-europe-north-america#mollie) |
+| Mollie | Europe; EUR, GBP, USD, CHF, SEK, NOK, DKK, PLN, CZK, HUF, RON, AED, ISK, AUD, CAD, NZD, HKD, SGD, JPY, ZAR | Cards, iDEAL, Bancontact, SEPA, Klarna and more | [Europe and North America](./payments-europe-north-america#mollie) |
 | Square | USD, CAD, GBP, EUR, AUD, JPY | Cards, Apple Pay, Google Pay, Cash App Pay | [Europe and North America](./payments-europe-north-america#square) |
+| Revolut Business | UK, Europe, US; GBP, EUR, USD and 23 more | Cards, Apple Pay, Google Pay, Revolut Pay | [Europe and North America](./payments-europe-north-america#revolut-business) |
+| Authorize.Net | US, Canada; USD, CAD, GBP, EUR, AUD, NZD | Cards | [Europe and North America](./payments-europe-north-america#authorize-net) |
+| Cybersource | Worldwide, through your Cybersource merchant account or bank | Cards | [Europe and North America](./payments-europe-north-america#cybersource) |
 | Xendit | Indonesia, the Philippines, Thailand, Vietnam, Malaysia; IDR, PHP, THB, VND, MYR, SGD, USD | Cards, e-wallets, bank transfers, QR payments | [Asia Pacific](./payments-asia-pacific#xendit) |
+| Midtrans | Indonesia; IDR | Cards, GoPay, ShopeePay, QRIS, virtual accounts, Indomaret, Alfamart | [Asia Pacific](./payments-asia-pacific#midtrans) |
+| Red Dot Payment | Singapore, Indonesia, Thailand, Malaysia; SGD, IDR, THB, MYR, USD | Cards | [Asia Pacific](./payments-asia-pacific#red-dot-payment) |
 | PayMongo | Philippines; PHP | Cards, GCash, Maya, GrabPay, plus QR Ph, online banking and BillEase | [Asia Pacific](./payments-asia-pacific#paymongo) |
 | Opn Payments (Omise) | Thailand, Malaysia, Singapore; THB, SGD, MYR, JPY, USD | Cards, PromptPay, TrueMoney, Thai mobile banking, Rabbit LINE Pay, ShopeePay | [Asia Pacific](./payments-asia-pacific#opn-payments-omise) |
 | KOMOJU | Japan; JPY | Cards, PayPay, konbini, Pay-easy, bank transfer, LINE Pay, Merpay, Rakuten Pay, Paidy | [Asia Pacific](./payments-asia-pacific#komoju) |
 | Mercado Pago | Brazil, Mexico, Argentina, Colombia, Chile, Peru, Uruguay; ARS, BRL, CLP, COP, MXN, PEN, UYU | Cards, Pix, boleto, OXXO, PSE, cash vouchers, Mercado Pago wallet | [Latin America](./payments-latin-america#mercado-pago) |
+| Getnet | Argentina, Brazil, Chile, Mexico, Spain; ARS, BRL, CLP, MXN, EUR | Cards, Pix, local methods | [Latin America](./payments-latin-america#getnet) |
 | Paystack | Nigeria, Ghana, South Africa, Kenya, Côte d’Ivoire; NGN, GHS, ZAR, KES, XOF, EGP, USD | Cards, bank transfer, USSD, mobile money, M-Pesa | [Africa](./payments-africa#paystack) |
 | Flutterwave | Across Africa; NGN, GHS, KES, ZAR, UGX, TZS, RWF, ZMW, MWK, XOF, XAF, EGP, USD, EUR, GBP | Cards, mobile money (M-Pesa, MTN, Airtel), bank transfer, USSD | [Africa](./payments-africa#flutterwave) |
 | Tap Payments | Saudi Arabia, the UAE, Kuwait, Bahrain, Qatar, Oman, Egypt; SAR, AED, KWD, BHD, QAR, OMR, EGP, JOD, USD, EUR, GBP | Cards, mada, KNET, BENEFIT, Apple Pay, STC Pay, Tabby, Tamara | [Middle East and Turkey](./payments-middle-east-turkey#tap-payments) |
@@ -41,7 +47,7 @@ Travellers pay you directly. Money goes straight into your own provider account:
 - **Start with where your travellers are.** A local provider usually offers the wallets and bank apps travellers there already use. Stripe covers cards worldwide.
 - **Check the currency.** A provider is only offered at checkout for tours priced in a currency it takes. If your website sells in another currency, the plugin's drawer warns you. Add the currency with the [Currency switcher](./currency-switcher) and give your tours a price in it.
 - **Check what you need for balances.** Charging a saved card automatically for a balance or instalment works with Stripe and Paystack. With other providers, travellers pay the balance from the reminder link.
-- **Check refunds.** Most providers refund straight from Tourtify. eSewa, Fonepay and Khalti refunds are made in the provider's own portal (see each page).
+- **Check refunds.** Most providers refund straight from Tourtify. eSewa, Fonepay, Khalti, Red Dot Payment and Getnet refunds are made in the provider's own portal, and Cybersource needs its optional REST keys (see each page).
 
 ## How to connect a provider
 

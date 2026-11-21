@@ -8,8 +8,8 @@ description: Show your website in more than one language, translate tours, pages
 Your website can be shown in your main language plus up to 10 more. Visitors switch language on your website, each language has its own addresses (such as `/de/…`), and search engines are told which page is which language. Anything you haven't translated yet shows in your main language.
 
 ::: info Where to find it
-- Choose languages: Console › Website › Appearance › Site details › **Website languages**
-- Translate the home page, menus and footer: Website › Appearance › Site details › **Translate the home page, menus and footer**
+- Choose languages: Console › Plugins › [Multilingual website](/plugins/multilingual) › **Extra languages**
+- Translate the home page, menus and footer: Website › Appearance › **Translate**
 - Translate a tour: the tour editor › **Translations**
 - Translate a page or post: open it from Website › Pages or Website › Blog
 :::
@@ -24,9 +24,9 @@ The language your team uses in the console is a separate choice for each person.
 
 ## Add a language
 
-1. Go to **Website › Appearance › Site details**.
-2. Under **Website languages**, tick the languages visitors can switch to (up to 10).
-3. Select **Save languages**.
+1. Go to **Plugins** and switch on [Multilingual website](/plugins/multilingual).
+2. Under **Extra languages**, choose the languages visitors can switch to (up to 10).
+3. Select **Save**.
 
 Your website now offers a language switcher, and each page is available under the language prefix, e.g. `yoursite.com/de/tours/everest-base-camp`. Pages in your main language keep their addresses without a prefix.
 
@@ -43,7 +43,7 @@ Content you write is translated piece by piece. Fields you leave empty show your
 
 **Home page, menus, footer and announcement bar**
 
-Go to **Website › Appearance › Site details** and select **Translate the home page, menus and footer**. The page is grouped by **Home page**, **Header**, **Footer**, **Menus** and **Announcement bar**.
+Go to **Website › Appearance › Translate**. The page is grouped by **Home page**, **Header**, **Footer**, **Menus** and **Announcement bar**.
 
 **Pages and blog posts**
 

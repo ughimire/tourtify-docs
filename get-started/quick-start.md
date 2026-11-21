@@ -34,7 +34,7 @@ Moving from another site? [Import a tour from its web address](/tours/import-a-t
 
 ## 4. Set prices
 
-Add **traveller types** (Adult, Child, Infant…) and what each pays. You can set a minimum number of travellers per type; seasonal, weekday and early-bird prices come with the [Dynamic pricing](/plugins/dynamic-pricing) plugin and automatic group savings with [Group discounts](/plugins/group-discounts). See [Pricing](/tours/pricing) and [Taxes](/tours/taxes).
+Add **traveller types** (Adult, Child, Infant…) and what each pays. You can set a minimum number of travellers per type; seasonal and weekday prices come with [Dynamic pricing](/plugins/dynamic-pricing), early-bird and last-minute deals with [Automatic discounts](/plugins/discounts), and automatic group savings with [Group discounts](/plugins/group-discounts). See [Pricing](/tours/pricing) and [Taxes](/tours/taxes).
 
 ## 5. Add departure dates
 

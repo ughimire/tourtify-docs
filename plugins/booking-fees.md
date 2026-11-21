@@ -29,36 +29,30 @@ Booking & traveller fees add a fee to every booking: once per booking, per trave
 
 1. Go to **Console › Plugins**.
 2. Find **Booking & traveller fees** and flip its switch on.
-3. Select **Configure**, set the fee name, how it's charged and the amount, then **Save**.
+3. Open **Sales › Pricing › Booking fees** and select **Add a fee**.
 
-## Settings
+The plugin's settings drawer shows how many fees are charged and opens this page; every fee is set up here.
 
-**Fee**
+## Add or change a fee
 
-| Setting | What it does | Default |
+Each fee is a row on **Sales › Pricing › Booking fees**. Select **Add a fee**, or the pencil on a row, and fill in:
+
+| Field | What it does | Default |
 |---|---|---|
-| Fee name | Shown on the price breakdown, invoices and bookings, e.g. "Park permit". Up to 60 characters. | Booking fee |
-| Charged | **Once per booking**, **Per traveller** or **Percentage of the price**. | Once per booking |
-| Amount | In your main currency, e.g. 3.50, or a percentage like 2.5. A percentage fee can be at most 100%. | 0 |
+| Fee name | Shown on the price breakdown, invoices and bookings, e.g. "Park permit". Up to 60 characters. | |
+| Charged | **Once per booking**, **Per traveller** or **Percentage of the price**. | Per traveller |
+| Amount | In your main currency, e.g. 3.50, or a percentage like 2.5 (at most 50%). | |
 | Amounts in other currencies | Fixed fees only. One per line, e.g. `EUR 3.00`. | Empty |
-
-**Display**
-
-| Setting | What it does | Default |
-|---|---|---|
+| Tours | Every tour, or only the tours you choose (e.g. a park permit on treks only). | Every tour |
 | Include the fee in displayed prices | Advertised prices include the fee. The fee is still shown as its own line at checkout. Off: tour pages show "+ fee at checkout". | On |
-
-**Refunds**
-
-| Setting | What it does | Default |
-|---|---|---|
 | Refund the fee when a booking is cancelled | Off: the fee line is marked non-refundable on the booking and its quote. | Off |
-
-**Exemptions**
-
-| Setting | What it does | Default |
-|---|---|---|
 | Don't charge it on bookings your team enters | Manual bookings made in the console (phone, walk-in, agent) skip the fee. | Off |
+
+The switch on a row pauses a fee without deleting it. Bookings already made keep their fees.
+
+::: info Moved in November 2026
+The fee that used to be set in the plugin's settings (the "standard fee") is now an ordinary row on this page, first in the list, with the same name, amounts and options. Prices didn't change.
+:::
 
 ## Fees in other currencies
 
