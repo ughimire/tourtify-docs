@@ -65,6 +65,8 @@ Go to **Growth › Marketing › Guest surveys**. Choose a **Period** (last 30 d
 
 ## Settings
 
+Open them with **Survey settings** at the top of **Marketing › Guest surveys** (or from **Plugins**).
+
 **When it goes out**
 
 | Setting | What it does | Default |

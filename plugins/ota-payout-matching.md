@@ -54,6 +54,8 @@ The payout header shows **Received**, **Expected for matched lines**, the **Diff
 
 ## Settings
 
+Open them with **Settings** at the top of **Finance › Payments › OTA payouts** (or from **Plugins**).
+
 | Setting | What it does | Default |
 |---|---|---|
 | Allowed difference | In the payout's currency. A line paid within this much of what you expected counts as matched (rounding and bank fees). 0–1000. | 1 |

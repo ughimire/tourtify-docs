@@ -57,6 +57,8 @@ Select **Export CSV** for every line of the period, each amount in its own curre
 
 ## Settings
 
+Open them with **Settings** at the top of **Operations › Team pay** (or from **Plugins**).
+
 | Setting | What it does | Default |
 |---|---|---|
 | Hours staff log need approval | When on, hours and days staff log for themselves wait for an owner or admin to approve them before they count towards pay. | On |

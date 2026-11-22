@@ -48,6 +48,8 @@ A service schedule is due by distance (or engine hours), by months, or both, whi
 
 ## Settings
 
+Open them with **Fleet settings** at the top of **Operations › Fleet** (or from **Plugins**).
+
 | Setting | What it does | Default |
 |---|---|---|
 | Distance in | **Kilometres** or **Miles**, for odometers and distance-based services. Boats and machines can count engine hours instead. | Kilometres |

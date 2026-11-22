@@ -80,6 +80,8 @@ From an open contract you can:
 
 ## Settings
 
+Open them with **Signing settings** at the top of **Enquiries › Contracts** (or from **Plugins**).
+
 | Setting | What it does | Default |
 |---|---|---|
 | Signing links expire after | Days before an unsigned link stops working (1–365). You can set another date on each contract. | 30 days |
