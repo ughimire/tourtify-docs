@@ -19,6 +19,7 @@ If you already send newsletters with Mailchimp or Brevo (formerly Sendinblue), t
 - When someone sends an enquiry, they're added too.
 - Each contact gets tags: **Traveller** or **Enquiry**, plus **Tour: (tour name)** when there is one. In Mailchimp these are contact tags. In Brevo they go into a contact attribute called `TOURTIFY_TAGS`, alongside `FIRSTNAME` and `LASTNAME`.
 - Adding a contact twice doesn't create a duplicate.
+- When you erase a traveller's data at their request (**Settings › Privacy**, the GDPR right to be forgotten), they are deleted in Mailchimp (permanently, Mailchimp's GDPR deletion) or Brevo too. If the service is busy, Tourtify tries again for several hours.
 
 Nothing changes for travellers on your website. The plugin works in the background.
 

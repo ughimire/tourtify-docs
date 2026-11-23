@@ -18,6 +18,7 @@ Tourtify sends an HTTP `POST` with a JSON body to each of your endpoints when so
 | `booking.cancelled` | A booking is cancelled |
 | `booking.expired` | A checkout expired unpaid and its seats were released |
 | `refund.succeeded` | A refund was sent to the traveller |
+| `refund.failed` | The payment provider failed a refund after accepting it (for example a closed card account or a returned bank transfer): the money stayed with the business. `refund.status` is `failed`; the booking's `paid` counts the money again and `refunded` no longer includes it. Sent once per refund, after `refund.succeeded` for the same `refund.id` |
 | `booking.balance_reminder` | A balance reminder was sent |
 | `booking.instalment_reminder` | An instalment reminder was sent |
 | `booking.trip_reminder` | A trip reminder was sent |

@@ -61,6 +61,7 @@ For security the signing secret is shown only once. If you lose it, rotate the s
 | Booking cancelled | A booking is cancelled | Yes |
 | Checkout expired unpaid | A checkout expired without payment | |
 | Refund sent | A refund succeeded | |
+| Refund failed | The payment provider failed a refund after accepting it, so the money stayed with you | |
 | Balance reminder sent | A balance reminder went to the traveller | |
 | Instalment reminder sent | An instalment reminder went to the traveller | |
 | Trip reminder sent | A trip reminder went to the traveller | |
