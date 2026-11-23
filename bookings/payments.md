@@ -52,7 +52,7 @@ Under **Payment methods** you see which methods your Stripe account offers (card
 
 ## Other payment providers
 
-PayPal, regional providers and bank transfer connect with your own account, once their plugin is on. See [Payment providers](/plugins/payment-providers) for the full list by country, including Razorpay, Khalti, eSewa, Fonepay, Mollie, Square, Xendit, Mercado Pago, Paystack, Flutterwave, iyzico, KOMOJU, PayMongo, Opn Payments, Tap Payments and [Pay by bank transfer](/plugins/bank-transfer).
+PayPal, regional providers and bank transfer connect with your own account, once their plugin is on. See [Payment providers](/plugins/payment-providers) for the full list by country, including Razorpay, Khalti, eSewa, Fonepay, Mollie, Viva.com, Redsys, Nexi XPay, Square, Xendit, Mercado Pago, Paystack, Flutterwave, iyzico, KOMOJU, PayMongo, Opn Payments, Tap Payments, Paymob, PayTabs, Pesapal, DPO Pay, Payfast, Windcave, ABA PayWay, VNPAY and [Pay by bank transfer](/plugins/bank-transfer).
 
 1. Switch on the provider's plugin in **Plugins**.
 2. In **Settings › Payments & tax › Payments**, choose **Add a provider** and pick it.

@@ -1,16 +1,16 @@
 ---
-title: Payments in Asia Pacific (Xendit, Midtrans, PayMongo, Omise, Red Dot, KOMOJU)
-description: Take e-wallet, QR, bank and card payments in Southeast Asia and Japan through Xendit, Midtrans, PayMongo, Opn, Red Dot Payment and KOMOJU accounts.
+title: Payments in Asia Pacific (Xendit, Midtrans, PayMongo, Omise, Red Dot, KOMOJU, Windcave, ABA PayWay, VNPAY)
+description: Take e-wallet, QR, bank and card payments in Southeast Asia and Japan through Xendit, Midtrans, PayMongo, Opn, Red Dot Payment and KOMOJU accounts, cards and wallets in New Zealand, Australia and the Pacific through Windcave, KHQR and cards in Cambodia through ABA PayWay, and VNPAY-QR and cards in Vietnam through VNPAY.
 ---
 
 # Payments in Asia Pacific <Badge type="info" text="All plans" />
 
-These providers offer the e-wallets, QR payments, bank apps and convenience-store payments travellers in Southeast Asia and Japan use. Money goes into your own provider account.
+These providers offer the e-wallets, QR payments, bank apps and convenience-store payments travellers in Southeast Asia and Japan use. Windcave is the usual gateway of tour businesses in New Zealand and the Pacific, and ABA PayWay of tour businesses in Cambodia. Money goes into your own provider account.
 
 ::: info At a glance
 - **Plan:** Starter, Growth and Scale
 - **Category:** Payment providers
-- **Where:** Plugins › Xendit, Midtrans, PayMongo, Opn Payments (Omise), Red Dot Payment or KOMOJU, and Settings › Payments & tax › Payments
+- **Where:** Plugins › Xendit, Midtrans, PayMongo, Opn Payments (Omise), Red Dot Payment, KOMOJU, Windcave, ABA PayWay or VNPAY, and Settings › Payments & tax › Payments
 :::
 
 ## Turn it on
@@ -145,6 +145,48 @@ Opn's payment page doesn't send the traveller back to your website. The webhook,
 ::: tip Card acquiring through your bank
 Many banks in the region provide card payments through Cybersource. If yours does, connect it with the [Cybersource](./payments-europe-north-america#cybersource) plugin.
 :::
+
+## Windcave
+
+**Who it suits:** tour and activity businesses in New Zealand, Australia, Fiji and the Pacific with a Windcave merchant account.
+
+**What it accepts:** cards, Apple Pay, Google Pay, Alipay, WeChat Pay and Account2Account, as set up on your Windcave account, on Windcave's Hosted Payment Page.
+
+**Currencies:** NZD, AUD, FJD, USD, GBP and EUR, as your Windcave account allows.
+
+**What you enter when connecting:** your **REST API username** and **REST API key** from Windcave. Use the UAT (test) pair in **Test** mode. If you only have Payline logins, ask Windcave support for a REST API user.
+
+**Notifications:** Windcave's Fail Proof Result Notification is set on every payment, so there's nothing to add in Windcave. Tourtify checks each payment with Windcave before anything counts.
+
+**Refunds:** full and partial, from Tourtify. Each refund carries its own request ID, so a refund resent after a network error is never made twice.
+
+## ABA PayWay
+
+**Who it suits:** tour businesses in Cambodia with an ABA Bank PayWay merchant profile.
+
+**What it accepts:** cards, ABA PAY, KHQR (any Cambodian banking app), Alipay, WeChat Pay and Google Pay, as switched on for your profile, on PayWay's checkout.
+
+**Currencies:** USD and KHR.
+
+**What you enter when connecting:** the **Merchant ID**, **API key** and **RSA public key** ABA Bank emails you. Paste the whole RSA key, including the BEGIN and END lines. In **Test** mode, use the sandbox details you get after registering at sandbox.payway.com.kh.
+
+**Notifications:** PayWay is told the notification address on every payment, so there's nothing to set up. Tourtify checks each payment with PayWay before anything counts.
+
+**Refunds:** full and partial, from Tourtify, within 30 days of the payment. ABA PAY and KHQR refunds are immediate; card, Alipay and WeChat Pay refunds follow your agreement with ABA Bank. Refunds need the refund feature switched on for your PayWay profile.
+
+## VNPAY
+
+**Who it suits:** tour businesses in Vietnam with a VNPAY merchant account.
+
+**What it accepts:** VNPAY-QR (scanned with almost any Vietnamese banking app), domestic ATM cards and bank accounts (NAPAS), and Visa, Mastercard and JCB, as switched on for your terminal, on VNPAY's payment page.
+
+**Currencies:** VND only.
+
+**What you enter when connecting:** the **Terminal ID** (vnp_TmnCode) and **Hash secret** (vnp_HashSecret) VNPAY emails you. In **Test** mode, use the sandbox details you get after registering at sandbox.vnpayment.vn.
+
+**Notifications (IPN):** copy the **Webhook URL** from the VNPAY plugin's settings and send it to VNPAY to set as your terminal's IPN URL. VNPAY needs it before your account goes live. Until it's set, payments are still confirmed when travellers come back to your website, and by asking VNPAY.
+
+**Refunds:** full and partial, from Tourtify. VNPAY's sandbox doesn't make refunds unless VNPAY switches them on for your test terminal.
 
 ## Saved cards
 

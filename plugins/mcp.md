@@ -8,7 +8,7 @@ description: Connect ChatGPT, Claude, Cursor, VS Code or any MCP app to your Tou
 Connect the AI app your team already uses (ChatGPT, Claude, Cursor, VS Code or any app that supports MCP) to your business, then ask in plain words: "What's on tomorrow?", "Who still owes a balance this week?", "How did sales this month compare with last month?". The app looks the answer up in Tourtify, as the person who connected it.
 
 ::: info At a glance
-- **Plan:** Starter and up (read-only). Write tools, with your approval for anything risky, are coming on Growth.
+- **Plan:** Starter and up. On Starter, apps can read only: the sign-in screen shows the change permissions as “Needs the Growth plan”, and a change tool answers that the plan is why. Changes (drafts, with your approval for anything risky) come with Growth and Scale.
 - **Category:** Integrations
 - **Where:** Plugins › AI app connections (MCP), and Settings › Integrations & developers › AI apps
 - **Server URL:** `https://app.tourtify.com/mcp`
@@ -137,6 +137,7 @@ The app reads a whole tour first (details, inclusions, FAQs, itinerary, photos, 
 - **Itinerary**: saved as a **draft in the trip builder**, day by day with each day's timeline. Your website keeps the published itinerary until the draft is published; if you edited it meanwhile, the app gets your latest version and merges into it.
 - **FAQs, photos** (from your media library) and **destinations, activities, categories**.
 - **Translations** (Multilingual plugin): the app reads every text of a tour next to its main-language source and saves the translation for one of your website's languages. Draft tours change straight away, published ones after your approval; undo for 30 days.
+  Website pages work the same way (`get_page_translation`, `save_page_translation`): draft pages change straight away, live pages after your approval.
 - **Options and prices**: ways to book a tour (for example Group and Private), each with its traveller types (Adult, Child 2–11…), prices and group prices, and how it's booked (instantly, on request, or by enquiry). Deposits stay in Tourtify.
 
 Prices, departure dates and a departure's seats (never below what's booked) or open/closed state work the same way. On a **draft tour** these happen straight away. On a **published tour** each change waits for your approval, because travellers would see it (bookings already made keep their price). **Publishing** a tour or its itinerary, and taking a tour off the website, always wait for your approval. Edits to a tour's details, FAQs, photos, classification and itinerary draft can be undone for 30 days; prices, dates and publishing are listed under **Changes made by AI apps** and changed back in Tours.

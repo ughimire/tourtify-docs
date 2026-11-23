@@ -24,6 +24,9 @@ Travellers pay you directly. Money goes straight into your own provider account:
 | eSewa | Nepal; NPR | eSewa wallet, linked bank accounts | [South Asia](./payments-south-asia#esewa) |
 | Fonepay | Nepal; NPR | Mobile banking apps, cards | [South Asia](./payments-south-asia#fonepay) |
 | Mollie | Europe; EUR, GBP, USD, CHF, SEK, NOK, DKK, PLN, CZK, HUF, RON, AED, ISK, AUD, CAD, NZD, HKD, SGD, JPY, ZAR | Cards, iDEAL, Bancontact, SEPA, Klarna and more | [Europe and North America](./payments-europe-north-america#mollie) |
+| Viva.com | Greece, Cyprus, Croatia, Portugal, Italy, Spain, rest of the EU and UK; EUR, GBP, PLN, RON, CZK, HUF, SEK, DKK | Cards, Apple Pay, Google Pay, PayPal, Klarna, iDEAL, BLIK, MB WAY, Multibanco, IRIS | [Europe and North America](./payments-europe-north-america#viva-com) |
+| Redsys | Spain (a bank TPV Virtual); EUR (USD, GBP, CHF, JPY if your bank enabled them) | Cards, Bizum | [Europe and North America](./payments-europe-north-america#redsys) |
+| Nexi XPay | Italy; EUR | Cards, Apple Pay, Google Pay, PayPal, Bancomat Pay, MyBank | [Europe and North America](./payments-europe-north-america#nexi-xpay) |
 | Square | USD, CAD, GBP, EUR, AUD, JPY | Cards, Apple Pay, Google Pay, Cash App Pay | [Europe and North America](./payments-europe-north-america#square) |
 | Revolut Business | UK, Europe, US; GBP, EUR, USD and 23 more | Cards, Apple Pay, Google Pay, Revolut Pay | [Europe and North America](./payments-europe-north-america#revolut-business) |
 | Authorize.Net | US, Canada; USD, CAD, GBP, EUR, AUD, NZD | Cards | [Europe and North America](./payments-europe-north-america#authorize-net) |
@@ -34,11 +37,19 @@ Travellers pay you directly. Money goes straight into your own provider account:
 | PayMongo | Philippines; PHP | Cards, GCash, Maya, GrabPay, plus QR Ph, online banking and BillEase | [Asia Pacific](./payments-asia-pacific#paymongo) |
 | Opn Payments (Omise) | Thailand, Malaysia, Singapore; THB, SGD, MYR, JPY, USD | Cards, PromptPay, TrueMoney, Thai mobile banking, Rabbit LINE Pay, ShopeePay | [Asia Pacific](./payments-asia-pacific#opn-payments-omise) |
 | KOMOJU | Japan; JPY | Cards, PayPay, konbini, Pay-easy, bank transfer, LINE Pay, Merpay, Rakuten Pay, Paidy | [Asia Pacific](./payments-asia-pacific#komoju) |
+| Windcave | New Zealand, Australia, Fiji, the Pacific; NZD, AUD, FJD, USD, GBP, EUR | Cards, Apple Pay, Google Pay, Alipay, WeChat Pay, Account2Account | [Asia Pacific](./payments-asia-pacific#windcave) |
+| ABA PayWay | Cambodia; USD, KHR | Cards, ABA PAY, KHQR, Alipay, WeChat Pay, Google Pay | [Asia Pacific](./payments-asia-pacific#aba-payway) |
+| VNPAY | Vietnam; VND | VNPAY-QR, domestic ATM cards, Visa, Mastercard, JCB | [Asia Pacific](./payments-asia-pacific#vnpay) |
 | Mercado Pago | Brazil, Mexico, Argentina, Colombia, Chile, Peru, Uruguay; ARS, BRL, CLP, COP, MXN, PEN, UYU | Cards, Pix, boleto, OXXO, PSE, cash vouchers, Mercado Pago wallet | [Latin America](./payments-latin-america#mercado-pago) |
 | Getnet | Argentina, Brazil, Chile, Mexico, Spain; ARS, BRL, CLP, MXN, EUR | Cards, Pix, local methods | [Latin America](./payments-latin-america#getnet) |
 | Paystack | Nigeria, Ghana, South Africa, Kenya, Côte d’Ivoire; NGN, GHS, ZAR, KES, XOF, EGP, USD | Cards, bank transfer, USSD, mobile money, M-Pesa | [Africa](./payments-africa#paystack) |
 | Flutterwave | Across Africa; NGN, GHS, KES, ZAR, UGX, TZS, RWF, ZMW, MWK, XOF, XAF, EGP, USD, EUR, GBP | Cards, mobile money (M-Pesa, MTN, Airtel), bank transfer, USSD | [Africa](./payments-africa#flutterwave) |
+| Pesapal | Kenya, Uganda, Tanzania, Rwanda, Malawi, Zambia; KES, UGX, TZS, RWF, MWK, ZMW, USD | Cards, M-Pesa, Airtel Money, MTN MoMo | [Africa](./payments-africa#pesapal) |
+| DPO Pay | Kenya, Tanzania, Uganda, Rwanda, Zambia, Zimbabwe, Botswana, Namibia, Malawi, Ghana, Mauritius, South Africa and more; USD, EUR, GBP and local currencies | Cards, M-Pesa, Airtel Money, MTN, Tigo Pesa, bank payments | [Africa](./payments-africa#dpo-pay) |
+| Payfast | South Africa; ZAR | Cards, Instant EFT, Capitec Pay, SnapScan, Zapper, Mobicred, Apple Pay | [Africa](./payments-africa#payfast) |
 | Tap Payments | Saudi Arabia, the UAE, Kuwait, Bahrain, Qatar, Oman, Egypt; SAR, AED, KWD, BHD, QAR, OMR, EGP, JOD, USD, EUR, GBP | Cards, mada, KNET, BENEFIT, Apple Pay, STC Pay, Tabby, Tamara | [Middle East and Turkey](./payments-middle-east-turkey#tap-payments) |
+| Paymob | Egypt, Saudi Arabia, the UAE, Oman; EGP, SAR, AED, OMR (one per account) | Cards, mada, OmanNet, Egyptian mobile wallets, Apple Pay, valU and other instalments, kiosk | [Middle East and Turkey](./payments-middle-east-turkey#paymob) |
+| PayTabs | Jordan, UAE, Saudi Arabia, Oman, Egypt, Kuwait, Qatar, Iraq, Morocco; the region's currency, USD, EUR, GBP | Cards, mada, KNET, Apple Pay, STC Pay, Tabby, Tamara, valU | [Middle East and Turkey](./payments-middle-east-turkey#paytabs) |
 | iyzico | Turkey; TRY, EUR, USD, GBP, CHF, NOK | Turkish cards with instalments, iyzico wallet, foreign cards | [Middle East and Turkey](./payments-middle-east-turkey#iyzico) |
 | Pay by bank transfer | Any | Transfer to your bank account, confirmed when you record it | [Pay by bank transfer](./bank-transfer) |
 

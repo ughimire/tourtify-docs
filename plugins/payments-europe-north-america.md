@@ -1,22 +1,22 @@
 ---
-title: Payments in Europe and North America (Mollie, Square, Revolut, Authorize.Net, Cybersource)
-description: Take card, wallet and local payments through Mollie, Square, Revolut Business, Authorize.Net or Cybersource, paid into your own account, refunds included.
+title: Payments in Europe and North America (Mollie, Viva.com, Redsys, Nexi, Square, Revolut, Authorize.Net, Cybersource)
+description: Take card, wallet and local payments through Mollie, Viva.com, Redsys, Nexi XPay, Square, Revolut Business, Authorize.Net or Cybersource, paid into your own account, refunds included.
 ---
 
 # Payments in Europe and North America <Badge type="info" text="All plans" />
 
-Mollie offers the local payment methods European travellers expect, such as iDEAL and Bancontact. Square and Revolut Business take cards and wallets through their own checkout pages. Authorize.Net and Cybersource connect the card merchant account you may already have with your bank. All of them pay into your own account. Stripe, built in, also covers these regions: see [Payments](/bookings/payments).
+Mollie and Viva.com offer the local payment methods European travellers expect, such as iDEAL, Bancontact, BLIK, MB WAY and IRIS. Redsys connects the virtual terminal (TPV Virtual) Spanish banks give their businesses, with Bizum, and Nexi XPay the terminal most Italian businesses have. Square and Revolut Business take cards and wallets through their own checkout pages. Authorize.Net and Cybersource connect the card merchant account you may already have with your bank. All of them pay into your own account. Stripe, built in, also covers these regions: see [Payments](/bookings/payments).
 
 ::: info At a glance
 - **Plan:** Starter, Growth and Scale
 - **Category:** Payment providers
-- **Where:** Plugins › Mollie, Square, Revolut Business, Authorize.Net or Cybersource, and Settings › Payments & tax › Payments
+- **Where:** Plugins › Mollie, Viva.com, Redsys, Nexi XPay, Square, Revolut Business, Authorize.Net or Cybersource, and Settings › Payments & tax › Payments
 :::
 
 ## Turn it on
 
 1. Go to **Plugins** in the console.
-2. Find the provider (**Mollie**, **Square**, **Revolut Business**, **Authorize.Net** or **Cybersource**) and flip its switch on.
+2. Find the provider (**Mollie**, **Viva.com**, **Redsys**, **Nexi XPay**, **Square**, **Revolut Business**, **Authorize.Net** or **Cybersource**) and flip its switch on.
 3. Then connect it in **Settings › Payments & tax › Payments**: choose **Add a provider**, pick it, choose a **Mode**, paste the keys and choose **Check and connect**.
 
 See [Payment providers](./payment-providers#how-to-connect-a-provider) for the common steps.
@@ -42,6 +42,74 @@ See [Payment providers](./payment-providers#how-to-connect-a-provider) for the c
 **Chargebacks:** a chargeback Mollie reports appears under Disputes on the booking, recorded as lost because Mollie has already taken the money back. Contest it with Mollie support.
 
 **Saved cards:** not supported. Balances are paid from the reminder link.
+
+## Viva.com
+
+**Who it suits:** tour and activity businesses with a Viva.com account, common in Greece, Cyprus, Croatia, Portugal, Italy and Spain, and available across the EU and UK.
+
+**What it accepts:** cards, Apple Pay, Google Pay, PayPal, Klarna, iDEAL, Bancontact, BLIK, MB WAY, Multibanco, IRIS and the other methods switched on in your Viva account, on Viva's Smart Checkout page.
+
+**Currencies:** EUR, GBP, PLN, RON, CZK, HUF, SEK and DKK. A currency other than your Viva account's own needs Viva's multicurrency to be switched on (cards and wallets only). Viva appears at checkout only for tours priced in one of these.
+
+**What you enter when connecting**
+
+| Field | Where to find it in Viva's Self Care |
+|---|---|
+| **Merchant ID** and **API Key** | Settings › API Access › Access Credentials. Used to check payments and to refund. |
+| **Smart Checkout client ID** and **client secret** | Settings › API Access › Smart Checkout Credentials. Used to open the payment page. |
+| **Payment source code** | Sales › Online payments › Websites / apps: the 4-digit code of your website's payment source. |
+
+Use your Viva demo account's credentials in **Test** mode and your live account's in **Live** mode. Tourtify checks both sets with Viva before connecting.
+
+**Set up the payment source:** Viva sends travellers back to the payment source's fixed addresses. Open the plugin's drawer, copy the **domain**, **Success URL** and **Failure URL** it shows, and paste them into your payment source in Viva. Tourtify finds the payment from the order code Viva adds and confirms it with Viva.
+
+**Webhook:** in Settings › API Access › Webhooks, add the plugin's **Webhook URL** for **Transaction Payment Created** and **Transaction Failed**. Viva checks the URL first, and Tourtify answers with your account's verification key. Viva's notifications aren't signed, so they only start a check: Tourtify reads the payment from Viva before anything counts.
+
+**Slower methods:** if a traveller picks Multibanco or a bank payment, the seats stay held while the money is on its way, and the booking confirms when Viva reports it paid.
+
+**Refunds:** full and partial, from Tourtify. Viva cancels a payment made today and refunds an older one. Refunds made in Viva's own dashboard aren't brought into Tourtify, so make them from the booking.
+
+**Saved cards:** not supported. Balances are paid from the reminder link.
+
+## Redsys
+
+**Who it suits:** businesses in Spain with a virtual terminal (TPV Virtual) from their bank, such as Santander, CaixaBank, BBVA or Sabadell.
+
+**What it accepts:** cards and Bizum, and any other method your bank switched on for the terminal, on Redsys' secure payment page.
+
+**Currencies:** EUR, and USD, GBP, CHF or JPY if your bank set the terminal up for them.
+
+**What you enter when connecting**
+
+| Field | Where to find it |
+|---|---|
+| **Merchant code (FUC)** | The 9-digit code your bank gave you. |
+| **Terminal** | Usually 1. |
+| **Signing key** | Redsys Administration Portal › Consulta datos del Comercio › the key icon next to the terminal. |
+
+Use your bank's test terminal and key in **Test** mode. Tourtify checks the code, terminal and key with a signed request before connecting.
+
+**Notifications:** Redsys is told the notification address on every payment and signs its result with your key, so there's nothing to set up. A payment counts only once Tourtify has checked that signature.
+
+**Refunds:** full and partial, from Tourtify.
+
+**Saved cards:** not supported. Balances are paid from the reminder link.
+
+## Nexi XPay
+
+**Who it suits:** businesses in Italy with a Nexi XPay e-commerce terminal.
+
+**What it accepts:** cards, Apple Pay, Google Pay, PayPal, Bancomat Pay and MyBank, as switched on for your terminal, on Nexi's secure payment page.
+
+**Currencies:** EUR.
+
+**What you enter when connecting:** your **API key** from the XPay back office (Business › APIs and Plugins). For **Test** mode, use a sandbox key from Nexi's developer test area.
+
+**Notifications:** Nexi is told the notification address on every payment and includes a token only that payment knows, so there's nothing to set up. Tourtify still checks each payment with Nexi before anything counts.
+
+**Bank payments:** a MyBank payment that is still pending keeps the seats held until it clears.
+
+**Refunds:** full and partial, from Tourtify. Each refund carries its own key, so a refund resent after a network error is never made twice.
 
 ## Square
 
