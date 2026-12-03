@@ -5,7 +5,7 @@ description: Every way travellers can pay you online in Tourtify, which countrie
 
 # Payment providers <Badge type="info" text="All plans" />
 
-Travellers pay you directly. Money goes straight into your own provider account: Tourtify never holds it and takes 0% commission. Only the provider's own fees apply. You can connect Stripe and any number of regional providers, and travellers choose how to pay at checkout.
+Travellers pay you directly. Tourtify supports Stripe plus 35 more payment gateways, 36 in total. Money goes straight into your own provider account: Tourtify never holds it and takes 0% commission. Only the provider's own fees apply. You can connect Stripe and any number of regional providers, and travellers choose how to pay at checkout.
 
 ::: info At a glance
 - **Plan:** Starter, Growth and Scale

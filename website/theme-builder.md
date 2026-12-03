@@ -1,15 +1,15 @@
 ---
-title: Themes and Theme Builder
-description: Choose a theme for your Tourtify website, then customise colours, fonts, header, footer and home page blocks in the Theme Builder.
+title: Themes and site editor
+description: Choose a theme for your Tourtify website, then customise colours, fonts, header, footer and home page blocks in the site editor.
 ---
 
-# Themes and Theme Builder
+# Themes and site editor
 
-Your theme decides how your whole website looks: colours, fonts, shapes, the header, the footer and the home page. Pick a ready-made theme in one click, then make it yours in the Theme Builder with a live preview. Nothing changes on your website until you press **Publish**.
+Your theme decides how your whole website looks: colours, fonts, shapes, the header, the footer and the home page. Pick a ready-made theme in one click, then make it yours in the site editor with a live preview. Nothing changes on your website until you press **Publish**.
 
 ::: info Where to find it
 Console › Website › Appearance (themes gallery)
-Console › Website › Appearance › Customize (Theme Builder)
+Console › Website › Appearance › Customize (site editor)
 :::
 
 ## Choose a theme
@@ -40,10 +40,10 @@ You can preview premium themes on any plan. Activating one needs the Growth or S
 :::
 
 ::: warning Unpublished changes
-Activating a theme discards any unpublished changes in the Theme Builder. Publish or save them first.
+Activating a theme discards any unpublished changes in the site editor. Publish or save them first.
 :::
 
-## Open the Theme Builder
+## Open the site editor
 
 Choose **Customize** on the active theme, or go to **Website › Appearance › Customize**. It opens the [visual editor](/website/page-builder) on **Site styles**: the same editor you use for the home page and every builder page, with the real website in the canvas.
 

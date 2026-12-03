@@ -68,5 +68,5 @@ When you reach the limit, new uploads are refused until you delete files or upgr
 
 - [Pages and blog](/website/pages-and-blog)
 - [Itinerary and content](/tours/itinerary-and-content)
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [SEO](/website/seo)

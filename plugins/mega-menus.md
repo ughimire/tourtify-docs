@@ -84,5 +84,5 @@ Menu items open as simple dropdowns again. Your mega menu choices are kept.
 
 - [Menus](/website/menus)
 - [Destinations & categories](/tours/destinations-and-categories)
-- [Themes & Theme Builder](/website/theme-builder)
+- [Themes & site editor](/website/theme-builder)
 - [Multilingual website](./multilingual)

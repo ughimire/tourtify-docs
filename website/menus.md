@@ -61,7 +61,7 @@ Items pointing at unpublished content show **Not published** and are hidden on t
 
 ## Use menus in the header and footer
 
-The header and footer builders can show *any* menu, not only the ones in a location. In the [Theme Builder](/website/theme-builder), add a **Menu** element to the header or a **Menu** widget to the footer and choose **Which menu**.
+The header and footer builders can show *any* menu, not only the ones in a location. In the [site editor](/website/theme-builder), add a **Menu** element to the header or a **Menu** widget to the footer and choose **Which menu**.
 
 ## Delete a menu
 
@@ -69,6 +69,6 @@ Select it in **Menu to edit**, then choose **Delete menu**. Pages and tours are 
 
 ## Related
 
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [Pages and blog](/website/pages-and-blog)
 - [Destinations and categories](/tours/destinations-and-categories)

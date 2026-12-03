@@ -38,7 +38,7 @@ See [Google Analytics](/plugins/google-analytics) and [Meta Pixel](/plugins/meta
 
 ## Custom code
 
-For security and privacy, Tourtify doesn't accept arbitrary tracking scripts. Third-party tags come only through plugins, which are consent-aware. You can still adjust the look of your site with **Custom CSS** in the [Theme Builder](/website/theme-builder).
+For security and privacy, Tourtify doesn't accept arbitrary tracking scripts. Third-party tags come only through plugins, which are consent-aware. You can still adjust the look of your site with **Custom CSS** in the [site editor](/website/theme-builder).
 
 ::: tip Bot protection
 Enquiry and contact forms are protected by a hidden honeypot field and rate limits, so you don't need a CAPTCHA and visitors aren't asked to solve puzzles.
@@ -52,5 +52,5 @@ Tourtify provides the consent mechanism, but you are responsible for your privac
 
 - [Google Analytics plugin](/plugins/google-analytics)
 - [Meta Pixel plugin](/plugins/meta-pixel)
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [Pages and blog](/website/pages-and-blog)

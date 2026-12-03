@@ -39,5 +39,5 @@ The plugin has no settings.
 
 - [Custom domains](/website/custom-domains)
 - [Own email server](./own-email-server)
-- [Theme builder](/website/theme-builder)
+- [site editor](/website/theme-builder)
 - [Plans and billing](/get-started/plans-and-billing)

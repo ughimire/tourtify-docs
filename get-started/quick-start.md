@@ -54,7 +54,7 @@ Set the tour's status to **Published**. It now appears on your website, in your 
 
 ## 8. Make it yours
 
-- Pick a theme and adjust your home page in **Website › Appearance › Customize**. See [Themes & Theme Builder](/website/theme-builder).
+- Pick a theme and adjust your home page in **Website › Appearance › Customize**. See [Themes & site editor](/website/theme-builder).
 - [Connect your own domain](/website/custom-domains) such as `www.himalayantrails.com`.
 - [Invite your team](/account/team-and-roles) so staff and guides have their own login.
 - Add [website languages](/website/languages) if your travellers speak other languages.

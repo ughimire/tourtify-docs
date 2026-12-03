@@ -67,5 +67,5 @@ Imported reviews are published straight away and marked with their source.
 
 - [Emails](/bookings/emails)
 - [SEO](/website/seo)
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [WhatsApp notifications plugin](/plugins/whatsapp-notifications)

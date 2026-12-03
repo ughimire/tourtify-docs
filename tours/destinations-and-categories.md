@@ -62,12 +62,12 @@ The list in the console shows how many tours each term has (including nested one
 ## Show them on your website
 
 - **Menus**: add individual terms, or **All destinations**, **All activities** and **All tour categories**, see [Menus](/website/menus).
-- **Home page**: add a Destinations, Activities or Tour categories block in the [Theme Builder](/website/theme-builder), as photo tiles or a compact list.
+- **Home page**: add a Destinations, Activities or Tour categories block in the [site editor](/website/theme-builder), as photo tiles or a compact list.
 - **Footer**: add the Destinations, Activities or Categories widget.
 
 ## Related
 
 - [Create a tour](/tours/create-a-tour)
 - [Menus](/website/menus)
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [SEO](/website/seo)

@@ -7,7 +7,7 @@ const WEBSITE = 'https://tourtify.com'
 const APP = 'https://app.tourtify.com'
 const TITLE = 'Tourtify Docs'
 const DESCRIPTION =
-  'Guides and reference for Tourtify, the commission-free booking platform for tour and activity operators: website, tours, bookings, payments, 60+ plugins and developer APIs.'
+  'Guides and reference for Tourtify, the commission-free booking platform for tour and activity operators: website, tours, bookings, payments, 99 plugins and developer APIs.'
 
 // Grouped like the console's plugin categories (Plugins page), in the same order.
 const plugins: DefaultTheme.SidebarItem[] = [
@@ -209,7 +209,7 @@ const guide: DefaultTheme.SidebarItem[] = [
       { text: 'Permalinks', link: '/website/permalinks' },
       { text: 'Redirects', link: '/website/redirects' },
       { text: 'Media library', link: '/website/media-library' },
-      { text: 'Themes & Theme Builder', link: '/website/theme-builder' },
+      { text: 'Themes & site editor', link: '/website/theme-builder' },
       { text: 'Visual editor & widgets', link: '/website/page-builder' },
       { text: 'Fonts', link: '/website/fonts' },
       { text: 'Menus', link: '/website/menus' },

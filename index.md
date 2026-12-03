@@ -26,7 +26,7 @@ features:
   - title: Website included
     details: Ten themes, a visual editor, pages, blog, menus, custom domains with automatic HTTPS, website languages and SEO built in.
   - title: Booking engine without commission
-    details: Live availability, no overselling, deposits, discounts, gift vouchers and Stripe, PayPal or 15+ regional providers paid straight to you.
+    details: Live availability, no overselling, deposits, discounts, gift vouchers and Stripe, PayPal or 35 other providers paid straight to you.
   - title: Operations that scale
     details: Manifests, QR check-in, resources and guides, suppliers, invoices, accounting sync and reports, with a role for every teammate.
 ---
@@ -55,9 +55,9 @@ All plans include unlimited tours, unlimited bookings and 0% booking commission.
   { icon: 'shield', title: 'Payments', text: 'Connect Stripe in minutes, add regional gateways and record offline payments.', link: '/bookings/payments' },
   { icon: 'users', title: 'Customers & portal', text: 'Customer records and My bookings, where travellers sign in with an emailed link or a password.', link: '/bookings/customers' },
   { icon: 'globe', title: 'Custom domains', text: 'Connect your own domain with a TXT and CNAME record. HTTPS is automatic.', link: '/website/custom-domains' },
-  { icon: 'layout', title: 'Theme Builder', text: 'Pick a theme, then edit header, footer, colours, fonts and home page blocks live.', link: '/website/theme-builder' },
+  { icon: 'layout', title: 'Site editor', text: 'Pick a theme, then edit header, footer, colours, fonts and home page blocks live.', link: '/website/theme-builder' },
   { icon: 'search', title: 'SEO', text: 'Titles, descriptions, schema, sitemaps, redirects and the per-page SEO score.', link: '/website/seo' },
-  { icon: 'puzzle', title: 'Plugins', text: 'Payments, inbox, campaigns, OTAs, point of sale, accounting and 60+ more. Switch on only what you need.', link: '/plugins/', badge: '63' },
+  { icon: 'puzzle', title: 'Plugins', text: 'Payments, inbox, campaigns, OTAs, point of sale, accounting and many more. Switch on only what you need.', link: '/plugins/', badge: '99' },
   { icon: 'mail', title: 'Emails', text: 'Branded booking emails, reminders and your own sending address.', link: '/bookings/emails' },
   { icon: 'chart', title: 'Reports', text: 'Revenue collected, conversion, lead time, top tours, balances and CSV exports.', link: '/bookings/reports' },
   { icon: 'download', title: 'Move from WordPress', text: 'Import WP Travel Engine trips, pages, posts and images with 301 redirects.', link: '/get-started/import-from-wordpress' },

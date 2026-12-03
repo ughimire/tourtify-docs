@@ -1,11 +1,11 @@
 ---
 title: Plugins
-description: Switch on payments, discounts, the inbox, campaigns, OTA channels, point of sale, accounting sync and 80+ more features from the Plugins page in the Tourtify console.
+description: Switch on payments, discounts, the inbox, campaigns, OTA channels, point of sale, accounting sync and 99 plugins and integrations in all from the Plugins page in the Tourtify console.
 ---
 
 # Plugins
 
-Plugins add features to your business and website. Each one is a self-contained feature, such as deposits, the shared inbox, a regional payment provider or accounting sync. You switch on only what you need, so your console and checkout stay simple.
+Plugins add features to your business and website. Tourtify has 99 plugins and integrations, all built by the Tourtify team. Each one is a self-contained feature, such as deposits, the shared inbox, a regional payment provider or accounting sync. You switch on only what you need, so your console and checkout stay simple.
 
 ::: info At a glance
 - **Where:** Console › Plugins (at the bottom of the sidebar)

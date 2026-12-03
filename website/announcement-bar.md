@@ -47,6 +47,6 @@ Your logo, brand colour and contact details live in [Business settings](/account
 
 ## Related
 
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
 - [Business settings](/account/business-settings)
 - [Menus](/website/menus)

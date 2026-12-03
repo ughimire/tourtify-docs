@@ -62,7 +62,7 @@ Each field shows the main-language text next to its translation. With the [AI as
 
 ### Which languages can I add?
 
-English, Spanish, French, German, Italian, Portuguese (Brazil and Portugal), Dutch, Polish, Swedish, Danish, Norwegian, Finnish, Czech, Russian, Ukrainian, Turkish, Arabic, Hebrew, Hindi, Nepali, Bengali, Chinese (Simplified), Japanese, Korean, Thai, Vietnamese, Indonesian and Malay.
+Your website is available in 29 languages, including right-to-left Arabic and Hebrew: English, Spanish, French, German, Italian, Portuguese (Brazil and Portugal), Dutch, Polish, Swedish, Danish, Norwegian, Finnish, Czech, Russian, Ukrainian, Turkish, Arabic, Hebrew, Hindi, Nepali, Bengali, Chinese (Simplified), Japanese, Korean, Thai, Vietnamese, Indonesian and Malay.
 
 ### Do I have to translate everything before I turn it on?
 

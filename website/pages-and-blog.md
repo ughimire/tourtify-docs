@@ -90,4 +90,4 @@ When you change a published page's slug or parent, Tourtify adds a 301 redirect 
 - [Menus](/website/menus)
 - [SEO](/website/seo)
 - [Redirects](/website/redirects)
-- [Themes and Theme Builder](/website/theme-builder)
+- [Themes and site editor](/website/theme-builder)
