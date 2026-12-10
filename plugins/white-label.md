@@ -17,7 +17,7 @@ White label removes every "powered by Tourtify" mention from your website, email
 
 Without the plugin, a small "Powered by Tourtify" line appears in your website footer, and emails to travellers end with "Booking system by Tourtify". With White label on:
 
-- Your website footer shows only your own text and links.
+- You can remove "Powered by Tourtify" from your website footer: open **Website › Customise › Footer** and press × on its widget. It is not removed for you.
 - Emails to travellers carry only your branding.
 - Booking PDFs, invoices and proposals sent with [Quotes & proposals](./quotes) carry only your brand.
 

@@ -80,27 +80,52 @@ The keys are checked with NPS when you connect. NPS also asks for a notification
 
 ## Fonepay
 
-**What it accepts:** mobile banking apps and cards through Fonepay.
+**What it accepts:** mobile banking apps, wallets and cards through Fonepay.
 
 **Currency:** NPR only. Fonepay appears at checkout only for tours priced in NPR.
 
-**What you enter when connecting**
+Fonepay has two setups. Choose one under **Setup** when you connect it in **Settings › Payments & tax › Payments**.
 
-| Field | Where to find it |
-|---|---|
+### New setup: Checkout by Fonepay
+
+Travellers pay on a payment page with "Checkout by Fonepay": on a computer they scan a QR with their mobile banking app or wallet; on a phone they pick their bank from a searchable list and its app opens with the payment ready to approve. The page updates by itself when the payment arrives.
+
+1. Choose **New setup**, then **Create key**. Tourtify keeps the private key, encrypted, and shows your **public key**.
+2. Copy the public key and send it to Fonepay with your request for Checkout by Fonepay (Fonepay checks every payment request against it).
+3. Fonepay sends you a **username**, a **password** and your 16-digit **terminal ID**. Enter them and choose **Check and connect**.
+4. For live payments, choose **Live**, enter the live username, password and terminal ID, and the live **API address** Fonepay sent with them.
+
+| Key | Where it comes from |
+| --- | --- |
+| **Your key** | Created in Tourtify. Send its public key to Fonepay. If you create a new key, Fonepay must register the new public key before payments work again. |
+| **Username**, **Password** | From Fonepay, for the Checkout by Fonepay API. |
+| **Terminal ID** | The 16-digit terminal ID of your Fonepay merchant account. |
+| **API address (live)** | From Fonepay with your live login. Leave empty in test mode. |
+
+**How payments are confirmed:** with Fonepay's status API, by the payment's reference, while the traveller is on the payment page and afterwards on a schedule. A traveller who pays and closes the page is confirmed all the same. There is no webhook to set up.
+
+### Old setup: web payment
+
+Travellers pay on Fonepay's own page and come back to your website.
+
+| Key | Where it comes from |
+| --- | --- |
 | **Merchant code (PID)** | From Fonepay when your web payment merchant account is set up. |
 | **Secret key** | Fonepay sends it with your merchant code (a separate one for the test environment). |
+| **Verification API username and password (optional)** | Ask Fonepay for transaction verification access. With it, a payment made in the banking app is confirmed even if the traveller never comes back to your website. |
 
 **Test and live:** Test mode uses dev-clientapi.fonepay.com and travellers can't pay for real. Live uses clientapi.fonepay.com.
 
-**How payments are confirmed:** when the traveller returns from Fonepay, Tourtify checks its signature and confirms the payment with Fonepay's verification API. There is no webhook to set up.
+**How payments are confirmed:** when the traveller returns from Fonepay, Tourtify checks its signature and confirms the payment with Fonepay's verification API. There is no webhook to set up. Without the optional verification login, a traveller who closes the tab after paying leaves the payment pending: check it in your Fonepay portal and record it on the booking.
+
+Changing from the old setup to the new one connects a new Fonepay account: earlier payments stay on the account that took them.
 
 **Refunds:** made through your Fonepay merchant portal or bank. Refund the traveller there, then choose **I refunded it in the provider's dashboard** on the booking.
 
 **Saved cards:** not supported.
 
-::: warning Closed tabs stay pending
-Fonepay can only be asked about a payment once the traveller has come back to your website. If they close the tab after paying, the payment stays pending: check it in your Fonepay portal and record it on the booking.
+::: warning Old setup: closed tabs can stay pending
+In the old setup without the verification login, Fonepay can only be asked about a payment once the traveller has come back to your website. If they close the tab after paying, the payment stays pending: check it in your Fonepay portal and record it on the booking. The new setup doesn't have this limit.
 :::
 
 ## Good to know
