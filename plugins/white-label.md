@@ -23,6 +23,8 @@ Without the plugin, a small "Secure booking powered by Tourtify" line appears in
 
 There is nothing else to set up. Your logo, colours and email branding stay as you set them in the console.
 
+Only want the footer line gone, or want it somewhere else? On the Scale plan you can switch "Secure booking powered by Tourtify" off, or place it in a footer row, in the [footer builder](../website/theme-builder#the-bottom-line) without turning White label on.
+
 ## Turn it on
 
 1. Go to **Plugins** in the console.

@@ -82,9 +82,20 @@ Row and header options:
 
 The footer has up to **three rows of one to four columns**. Drag widgets between columns; click a row name to change its columns, widths, alignment and colours. You can also **Start from a layout**.
 
-Widgets: About, Logo, Menu, Contact, Social, Tours, Destinations, Activities, Categories, Review rating, Secure payments, Text, Button and Copyright (`© {year} {site}` is filled in for you).
+Widgets: About, Logo, Menu, Contact, Social, Tours, Destinations, Activities, Categories, Review rating, Secure payments, Text, Button, Copyright (`© {year} {site}` is filled in for you), Legal links and Powered by Tourtify.
 
-The About text and social links come from **Website › Appearance › Site details**; contact details come from **Settings › Business › Business details**. "Secure booking powered by Tourtify" and the cookie settings link always show at the very bottom.
+The About text and social links come from **Website › Appearance › Site details**; contact details come from **Settings › Business › Business details**. 
+
+### The bottom line
+
+Under your rows sits one small line: **Accessibility**, **Cookie settings**, **Privacy policy**, **Your data rights**, **Sitemap** and "Secure booking powered by Tourtify". Open **Site styles › Footer › Bottom line** to change it:
+
+- **Switch a link off** with its toggle. This works on every plan. Where privacy law applies (EU, UK, California and others) visitors must be able to change their cookie choice, so keep the Cookie settings link somewhere.
+- **Place the links in a row** by adding the **Legal links** widget to any column (for example the first column of the bottom row). Choose which links it shows, and whether they sit side by side or as a list. The links then leave the bottom line.
+- **Place "Secure booking powered by Tourtify" in a row** with the **Powered by Tourtify** widget.
+- **Remove "Secure booking powered by Tourtify"** with its toggle on the **Scale** plan. On other plans the toggle shows which plan removes it, with a link to upgrade; the line stays on your website. Turning on the [White label](../plugins/white-label) plugin (Scale) removes it everywhere at once, together with the Tourtify mentions in emails and PDFs.
+
+Checkout pages show no footer rows, so links you placed in a row appear on the bottom line there. Licence numbers (Settings › Region), Gift vouchers and Package travel links stay on the bottom line.
 
 ## Arrange home page blocks
 
