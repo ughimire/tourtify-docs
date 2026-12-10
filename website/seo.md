@@ -52,7 +52,7 @@ Scores appear as a column in **All tours**, **All pages** and **All posts**, so 
 | Structured data (schema.org) | `TouristTrip` with offers on tour pages, `FAQPage`, `BreadcrumbList`, `TravelAgency`, `WebSite` with site search, `ItemList` on listings, `Review` and `AggregateRating` (from verified reviews only), `VideoObject` |
 | sitemap.xml | `/sitemap.xml` lists your home page, tours, destination/activity/category pages, pages and posts, with last-modified dates |
 | robots.txt | `/robots.txt` allows all public pages, keeps checkout, booking and account pages out of search, and points to your sitemap |
-| llms.txt | `/llms.txt`, a plain-text guide to your site for AI assistants |
+| llms.txt | `/llms.txt` and `/llms-full.txt`, plain-text guides to your site for AI assistants, written and kept up to date for you. Add your own notes at the top (by hand or with Write with AI) in **Website health › Search engine settings › For AI assistants**, and link the files in your footer from the Legal links widget |
 | 301 redirects | Renaming a tour slug or moving a page redirects the old URL automatically |
 
 ::: warning Drafts are invisible

@@ -91,7 +91,13 @@ The About text and social links come from **Website › Appearance › Site deta
 Two widgets sit in your footer's bottom row from the start, and you treat them like any other widget:
 
 - **Legal links**: Accessibility, Sitemap, Cookie settings, Privacy policy and Your data rights, plus Gift vouchers and Package travel when they apply to you. Drag it to any row and column (for example the first column of the top row), click it to switch single links off or show them as a list, or remove it. This works on every plan. Where privacy law applies (EU, UK, California and others) visitors must be able to change their cookie choice, so keep the Cookie settings link somewhere.
-- **Powered by Tourtify**: shows "Secure booking powered by Tourtify". You can move it to any row and column on every plan. Removing it is included with the **Scale** plan; on other plans the builder shows which plan removes it, with a link to upgrade. Turning on the [White label](../plugins/white-label) plugin (Scale) hides it everywhere at once, together with the Tourtify mentions in emails and PDFs.
+- **Powered by Tourtify**: shows the Tourtify mark and "Powered by Tourtify". You can move it to any row and column on every plan. Removing it is included with the **Scale** plan; on other plans the builder shows which plan removes it, with a link to upgrade. Turning on the [White label](../plugins/white-label) plugin (Scale) hides it everywhere at once, together with the Tourtify mentions in emails and PDFs.
+
+When Copyright, Legal links and Powered by Tourtify follow each other at the end of a column, your website shows them together on **one line** under that row's columns: copyright on the left, links in the middle, the credit on the right (stacked on a phone). Put another widget between them, or give Legal links a heading, to keep them in the column.
+
+Legal links can also link your website's files **for AI assistants** (`/llms.txt` and `/llms-full.txt`): click the widget and switch them on. Your website writes both files itself and keeps them up to date; add your own words at the top in **Website › Website health › Search engine settings › For AI assistants**, by hand or with **Write with AI**.
+
+**Links in text.** The Text and Copyright widgets accept links: write `<a href="https://example.com">link text</a>` (or `/contact`, `mailto:`, `tel:`). Other HTML is removed.
 
 Checkout pages show no footer rows: they keep these links on one line at the bottom. Licence numbers (Settings › Region) always show under the footer.
 
@@ -145,7 +151,8 @@ The tour page is part of your theme. It saves as a draft with your other changes
 - Changes **autosave as a draft** ("Draft saved · not live yet"). Visitors see nothing until you publish.
 - Choose **Preview** to open the draft in a new tab.
 - Choose **Publish** to make the draft live.
-- **More actions › Discard draft** throws away all unpublished changes.
+- **Discard changes** (beside Publish while there are unpublished changes, and under More actions) throws away
+  everything unpublished after a confirmation: the editor goes back to what is live.
 
 If the draft changes in another tab or by a teammate, the builder warns you and lets you **Load their version** or **Keep mine**.
 
