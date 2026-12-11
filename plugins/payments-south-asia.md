@@ -102,6 +102,8 @@ Travellers pay on a payment page with "Checkout by Fonepay": on a computer they 
 | **Terminal ID** | The 16-digit terminal ID of your Fonepay merchant account. Spaces and dashes are removed for you. |
 | **API address (live)** | From Fonepay with your live login. Leave empty in test mode. |
 
+**Two websites on one Fonepay account.** Both websites must sign with the same key, and Fonepay keeps one public key for the account. On the website where the key was created, the owner chooses **Download private key** (it asks for their password, and the download is recorded in the activity log). On the other website, choose **I have my own private key**, paste the file's text, and enter the same username, password and terminal ID. The same public key then shows on both. Keep the file safe and never send it to anyone: Fonepay only needs the public key. Only the owner of the business sees this option. Don't choose **Create a new key** on either website afterwards, or that website stops matching the key Fonepay has.
+
 **Check and connect** signs in to Fonepay with your key and asks it about the terminal ID, so a wrong username, password, key or terminal ID is told here and not on a traveller's first payment. If Fonepay can't be reached, nothing is saved and you can try again.
 
 **How payments are confirmed:** with Fonepay's status API, by the payment's reference, while the traveller is on the payment page and afterwards on a schedule. A traveller who pays and closes the page is confirmed all the same. There is no webhook to set up.
