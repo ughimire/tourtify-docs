@@ -99,8 +99,10 @@ Travellers pay on a payment page with "Checkout by Fonepay": on a computer they 
 | --- | --- |
 | **Your key** | Created in Tourtify. Send its public key to Fonepay. If you create a new key, Fonepay must register the new public key before payments work again. |
 | **Username**, **Password** | From Fonepay, for the Checkout by Fonepay API. |
-| **Terminal ID** | The 16-digit terminal ID of your Fonepay merchant account. |
+| **Terminal ID** | The 16-digit terminal ID of your Fonepay merchant account. Spaces and dashes are removed for you. |
 | **API address (live)** | From Fonepay with your live login. Leave empty in test mode. |
+
+**Check and connect** signs in to Fonepay with your key and asks it about the terminal ID, so a wrong username, password, key or terminal ID is told here and not on a traveller's first payment. If Fonepay can't be reached, nothing is saved and you can try again.
 
 **How payments are confirmed:** with Fonepay's status API, by the payment's reference, while the traveller is on the payment page and afterwards on a schedule. A traveller who pays and closes the page is confirmed all the same. There is no webhook to set up.
 
