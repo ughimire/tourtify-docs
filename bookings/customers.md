@@ -44,10 +44,10 @@ Repeat travellers are your cheapest bookings. Use the **Repeat travellers** segm
 Travellers sign in with the email they booked with. No account is needed before booking.
 
 1. On your website, the traveller chooses **My bookings** (`/account`), or opens the link in any booking email.
-2. Under **How to sign in**, they enter their email and choose **Email me a sign-in link**. The link works once and expires in 30 minutes; they then stay signed in on that device for 30 days.
-3. Once signed in, they can **Set a password to sign in without an emailed link** (at least 8 characters). Next time they can sign in with their email and **Password** instead. **Change your password** is in the same place.
+2. They enter the email they booked with and choose **Email me a sign-in link**. The link works once and expires in 30 minutes; they then stay signed in on that device for 30 days. The same email has a 6-digit code: reading it on another device, they type the code on the **Check your inbox** step instead of opening the link.
+3. Once signed in, **Settings** has **Password** (at least 8 characters). Next time they can choose **Sign in with a password instead** on the sign-in page. **Your details** (name, phone, emergency contact, dietary needs or allergies) fill in their next booking when they are signed in. Settings also shows **Where you’re signed in**, with **Sign out everywhere else** for a lost phone or a shared computer, and **Your data**.
 
-Travellers who forget their password use the emailed link, then set a new one. If someone asks for a link with an email that has no bookings, they are told so by email.
+Travellers who forget their password choose **Forgot password?** on the sign-in page: they get the same one-time link by email, and it opens their account on **Choose a new password**. If someone asks for a link with an email that has no bookings, they are told so by email.
 
 They can also find a single booking with its **Booking reference** and **Surname on the booking**.
 
@@ -63,6 +63,8 @@ They can also find a single booking with its **Booking reference** and **Surname
 | Before you travel | Add traveller details and sign waivers, when those plugins are on; send each group member their own link |
 | Change or cancel | Move to another date or cancel, within your rules, with [Self-service changes](/plugins/self-service-changes) |
 | Contact you | **Contact us** |
+
+To make the account yours, open **Website › Pages › My bookings** and select the required block. You can change the sign-in heading and words, add a note for signed-in travellers, a help box with a button, and up to six useful links (packing list, visa information, travel insurance), and choose whether travellers can save their details, set a password and see the link to Saved trips.
 
 Add **My bookings** to your header menu or header builder so travellers can always find it.
 
