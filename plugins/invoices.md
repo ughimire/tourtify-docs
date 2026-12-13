@@ -52,7 +52,7 @@ Your legal name and registered address come from **Settings › Business details
 | Setting | What it does | Default |
 |---|---|---|
 | Email the invoice to the traveller | Sends the PDF by email when it's issued. | On |
-| Note at the bottom of every invoice | Payment terms, bank details or a thank-you. | Empty |
+| Note at the bottom of every invoice | Payment terms, bank details or a thank-you. Credit notes leave it out. | Empty |
 
 ## Using the Invoices page
 
