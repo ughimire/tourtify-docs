@@ -20,6 +20,8 @@ Sales pipeline turns your enquiries into a sales pipeline, on the Enquiries page
 2. At 8:00 in your business's time zone, everyone with follow-ups due that day, or overdue, gets one email listing them. Only enquiries with someone in **Handled by** are included.
 3. **Follow-ups due** above the list shows everything due today or overdue, oldest first. Next to each enquiry you see **Follow up today**, **Follow-up overdue** or the day.
 4. When you mark an enquiry **Won** or **Lost**, its follow-up date is cleared. For a lost enquiry, choose **Why it was lost**: price or budget, no dates that suit, booked with someone else, stopped replying, not a trip you run, postponed their trip, or other. Reopening an enquiry clears the reason.
+5. Write the **Next step** ("Send the itinerary", "Call back on Friday"). It shows on the board card and in the morning email.
+6. Under **Activity**, log each **Call**, **Email**, **Message**, **Meeting** or **Note** with what was said, and set the next follow-up and next step in the same step. Logging a call, email, message or meeting moves a **New** enquiry to **Contacted**. The history shows who did what and when; only the person who logged an entry can remove it.
 
 ### Pipeline board (Growth)
 

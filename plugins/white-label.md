@@ -21,7 +21,18 @@ Without the plugin, a small "Powered by Tourtify" line appears in your website f
 - Emails to travellers carry only your branding.
 - Booking PDFs, invoices and proposals sent with [Quotes & proposals](./quotes) carry only your brand.
 
-There is nothing else to set up. Your logo, colours and email branding stay as you set them in the console.
+Your logo, colours and email branding for travellers stay as you set them in the console.
+
+### For your team (Scale)
+
+White label also rebrands the console your own team works in. Open **Plugins › White label › Settings** and set, all optional (an empty field uses your business name, logo and colour):
+
+- **Software name your team sees**, **console logo** (and a dark-mode version) and **console colour**: used in the sidebar, page titles, sign-in page, the assistant and team emails.
+- **Sign-in page** background colour or picture.
+- **Team emails**: sender name, reply-to address and footer.
+- **Support link**: where Help and Support go (https); empty hides them.
+
+The business owner, who holds the Tourtify account, still sees Tourtify's support chat and the Community; the rest of the team does not.
 
 Only want the footer line gone, or want it somewhere else? The line is a footer widget: move it to any row on every plan, and on the Scale plan remove it in the [footer builder](../website/theme-builder#legal-links-and-powered-by-tourtify) without turning White label on.
 
@@ -30,7 +41,7 @@ Only want the footer line gone, or want it somewhere else? The line is a footer 
 1. Go to **Plugins** in the console.
 2. Find **White label** and flip its switch on.
 
-The plugin has no settings.
+The branding and team settings above are optional; the plugin works as soon as it is on.
 
 ## Good to know
 

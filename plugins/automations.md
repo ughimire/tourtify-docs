@@ -86,6 +86,13 @@ Leave everything open to send to every booking. Or narrow it down:
 
 Write the **Subject** and the message. Simple formatting works: `**bold**`, `*italic*`, lists starting with "- " and links. Click a tag to insert it. **Preview** shows the email with sample data from your first tour. **Send test to me** sends it to your own address.
 
+**Also send as a text** (when [SMS](./sms-notifications.md) or [WhatsApp](./whatsapp-notifications.md) notifications are on and connected): the same automation also goes to the traveller's mobile.
+
+- **SMS**: its own short text (tags work). Travellers who text STOP get no more texts.
+- **WhatsApp**: an approved template with its values. WhatsApp only lets a business start a chat with one, and only travellers who opted in get it.
+
+Texts go to travellers with a booking; enquiry automations go by email only. Each channel is sent once on its own: a text the provider couldn't send is tried again (up to three times) without resending the email. A booking without a mobile number gets the email only.
+
 Set it to **Active: sends automatically** or **Paused: saved but not sent**, then **Save automation**.
 
 ### Merge tags

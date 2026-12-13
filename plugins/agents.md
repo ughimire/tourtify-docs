@@ -56,6 +56,18 @@ Open **Growth › Sales channels › Agents**.
 
 Select **Add agent** and fill in **Name**, **Company** (optional), **Commission (%)**, **Email**, **Phone**, **Referral code** (made from their name if empty) and **Notes** (payment details, agreement, contact person). Keep **Active** on so new bookings through their link are credited to them.
 
+**Rates per tour (rate sheet)**
+
+From an agent's **Actions** menu, select **Rates per tour** to give them their own terms on some tours instead of their usual commission:
+
+| Terms | What the agent earns |
+|---|---|
+| **Percent of the sale** | A different percentage on this tour (up to 50%). |
+| **Amount per traveller** | A fixed commission for each traveller on the booking. |
+| **Net price per traveller** | You agree a contract price per traveller. Whatever they sell above it is theirs; selling at or below it earns nothing. |
+
+Amounts are in your main currency. Each tour can have one rate per agent. Tours without a rate use the agent's usual commission. The agent's row shows **Own rates on 3 tours**. New bookings use the rates; bookings already credited keep the terms they had. Quotes in the partner portal, statements, payouts and profit per departure all use the same rate.
+
 **Performance**
 
 The **Performance** view shows **Bookings from agents**, **Sales**, **Commission earned** and **Owed to agents (all time)** for the dates you choose. Each agent shows their bookings, earned and owed amounts. A paused agent is marked **Paused**.
@@ -68,6 +80,7 @@ The **Performance** view shows **Bookings from agents**, **Sales**, **Commission
 - **Send portal invite**: emails the agent a link to the partner portal
 - **Record payout**: what you paid the agent outside Tourtify (bank transfer, cash…), with amount, currency and reference
 - **Payout history**: payouts you recorded, newest first. **Undo payout** makes the commission owed again.
+- **Rates per tour**: the agent's rate sheet (see above)
 - **Edit**
 
 ## Good to know

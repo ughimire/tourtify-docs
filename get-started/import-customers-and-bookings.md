@@ -1,14 +1,14 @@
 ---
 title: Move from another booking system
-description: Import your customer list and past and upcoming bookings from FareHarbor, Rezdy, Bókun, Peek, Checkfront or any spreadsheet, with a dry run that checks every row first.
+description: Import your tours, customer list and past and upcoming bookings from FareHarbor, Rezdy, Bókun, Peek, Checkfront or any spreadsheet, with a dry run that checks every row first.
 ---
 
 # Move from another booking system
 
-Bring your customers and your booking history with you. Export a CSV from your old system, upload it, check the column matching, and Tourtify checks every row before anything is saved.
+Bring your tours, customers and booking history with you. Export a CSV from your old system, upload it, check the column matching, and Tourtify checks every row before anything is saved.
 
 ::: info Where to find it
-Console › Settings › Integrations & developers › Import › **Customers & bookings** (also from **Customers › Import**)
+Console › Settings › Integrations & developers › Import › **Tours, customers & bookings** (also from **Customers › Import**)
 :::
 
 ## Supported exports
@@ -24,9 +24,24 @@ Console › Settings › Integrations & developers › Import › **Customers & 
 
 Column names vary between accounts and versions. Tourtify matches what it recognises; you can change any column on the **Columns** step. Blank templates are on the upload page.
 
+## Tours first
+
+Import your product or activity list before your bookings: bookings then land on the tours of the same name. Choose **Your tours** on the upload page, or start from the tours template. Each row becomes a **draft** tour with:
+
+| Column | Becomes |
+|---|---|
+| Tour name | The tour's name (a tour that already has the name is left as it is) |
+| Short and full description | Summary and description (plain text or HTML) |
+| Duration | Hours or minutes for a day tour ("3 hours", "1h 30m", "90 min"); days for a multi-day trip ("5 days") |
+| Adult price | The Adult price of a *Standard* option, when it is in your main currency. A price in another currency is shown on the tour to set yourself, never converted |
+| Maximum group size, highlights, included, not included | The matching tour fields (lists one per line, or separated by \|) |
+| Cover image URL | The cover photo |
+
+Nothing is published: check each tour, add photos and dates, then publish it.
+
 ## The steps
 
-1. **Upload.** Choose *Past and upcoming bookings* or *A customer list*, pick the system (or let Tourtify recognise it), and drop the file (up to 50 MB).
+1. **Upload.** Choose *Past and upcoming bookings*, *A customer list* or *Your tours*, pick the system (or let Tourtify recognise it), and drop the file (up to 50 MB).
 2. **Columns.** Check which column holds each field and how dates are written (day/month/year, month/day/year or year-month-day). Example values from your file are shown beside each field.
 3. **Tours** (bookings only). Each tour or product name in the file goes onto one of your tours, onto a new **draft** tour, or is left out.
 4. **Check.** A dry run reads every row: ready to import, already imported, left out (pending, abandoned or quoted bookings), and rows with problems, with the line number and what's wrong. Download the problems as a spreadsheet, fix them and import the file again later.

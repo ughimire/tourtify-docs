@@ -21,7 +21,7 @@ Profit is revenue minus costs:
 - **Costs**: the tour's default costs (counted live on each departure unless you change them there), the departure's own cost lines, and guide pay.
 - **Commission and fees**: agent commission, and your payment provider's fee on online payments (the percentage you set).
 
-Each departure shows its **Profit**, **Margin** and break-even: how many travellers it needs to cover its fixed costs. Departures below your healthy margin are shown in amber, loss-making ones in red.
+Each departure shows its **Profit**, **Margin** and break-even: how many travellers it needs to cover its fixed costs. Departures below your healthy margin are shown in amber, loss-making ones in red. A departure that has sales but no costs yet shows every sale as profit, so the **Costs** tile on the report warns you how many departures have no costs entered.
 
 Travellers see nothing of this.
 

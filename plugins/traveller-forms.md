@@ -45,7 +45,7 @@ The Traveller details plugin collects everything you need for the trip after the
    - **Asked**: **Per traveller** or **Per booking**.
    - **Required**, if it must be answered.
    - **Help text**, shown under the question, e.g. "As printed in your passport".
-4. Under more options, you can set age limits for a date of birth (minimum and maximum age on the trip date), or show a question only when another answer equals a value.
+4. Under more options, you can set age limits for a date of birth (minimum and maximum age on the trip date), or show a question only when another answer equals a value. Tick **Office only** for answers guides don't need, such as a passport number. Guides then don't see the answer on the manifest, its spreadsheet or the field app, while your office team still does.
 5. Use **Move up** and **Move down** to order questions.
 6. Select **Save questions**.
 

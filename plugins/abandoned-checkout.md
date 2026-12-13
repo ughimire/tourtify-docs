@@ -60,6 +60,16 @@ Suggested use: reminder 1 is a friendly nudge soon after they left (best without
 |---|---|---|
 | If their date sells out | **Stop the reminders**, or **Keep going, suggesting other dates**. Checked again before every reminder. | Stop the reminders |
 
+**Text reminder** (needs the [SMS notifications](./sms-notifications) plugin)
+
+| Setting | What it does | Default |
+|---|---|---|
+| Also send one reminder as a text | Sends a short text with one reminder's email. It has its own short link back to the booking. | Off |
+| Text with | Which reminder the text goes with: 1, 2 or 3. | Reminder 1 |
+| Your text (optional) | Your own wording, up to 300 characters. You can use `{name}`, `{tour}` and `{link}`; "Reply STOP to opt out." is added. | "Hi {name}, your {tour} booking is still waiting. Finish it here: {link}" |
+
+A reminder text is marketing, so it goes only to travellers who agreed to marketing (signed up or ticked the box) and gave a mobile number. It goes out between 8 am and 9 pm in your business's time zone; at night only the email goes. Numbers that texted STOP never get one.
+
 ::: warning Offers need Promo codes
 Both offer types use the [Promo codes](./promo-codes) plugin. A code you enter must exist and be active. Single-use codes need Promo codes switched on first.
 :::
@@ -70,7 +80,7 @@ Open **Sales › Bookings › Abandoned checkouts** to see every abandoned check
 
 - The summary shows **Recovered revenue**, **Travellers reminded** and the recovery rate for the last 7, 30 or 90 days.
 - Each row shows the traveller, tour, value and status (**In sequence**, **Recovered**, **Finished**, **Stopped**, and so on).
-- **View details** shows each reminder: sent, opened, clicked, and which one led to the booking.
+- **View details** shows each reminder: sent, opened, clicked, and which one led to the booking. A text shows as **Text with reminder 1** with its taps; each reminder card counts the texts sent and tapped.
 
 From a row's **Actions** menu you can **Send reminder now** or **Stop reminders** for that traveller.
 

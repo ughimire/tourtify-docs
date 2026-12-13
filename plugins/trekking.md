@@ -85,6 +85,8 @@ Everyone who works your treks: guides, porters, cooks and Sherpas, with licence 
 
 Days × daily wage and allowance, plus agreed extras, for every trek. **Owed now (treks finished)** lists who to pay; select **Pay** to record a payment (cash, bank transfer, mobile wallet, cheque or other). **Undo payment** makes the treks owed again.
 
+What a lodge night or an evacuation cost you, and crew wages, show only to people who see pay or finance (owners, admins and anyone you give those permissions). A team member who can change the trek but not see costs can still save a night or an incident: the cost stays as it was.
+
 ## Good to know
 
 - Fees are worked out per traveller from their nationality and the days the trek spends in the area. SAARC travellers pay the foreigners' fee when there is no SAARC fee. Citizens with no fee don't need the permit.
