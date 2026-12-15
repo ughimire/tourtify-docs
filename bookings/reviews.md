@@ -20,6 +20,16 @@ The sidebar badge and the dashboard show reviews waiting for approval.
 3. The review is marked **Verified booking**.
 4. Depending on your publishing setting, it goes live or waits in **Pending**.
 
+## Where review requests send people
+
+In **Reviews › Settings**, under your Google and Tripadvisor links, choose **Where should review requests send people?**
+
+- **Your website** (default): the email shows stars and a button to your review page. Reviews appear on your tour pages.
+- **Straight to Google** or **Straight to Tripadvisor**: one button that opens that site's review form. Travellers are not asked to review twice.
+- **Let them choose**: one email with a button for each place you set up, plus your website.
+
+A review site option is greyed out until you add its link above. Everyone gets the same email, whatever rating they might give: Google and Tripadvisor do not allow asking only happy customers. Clicks on the button are counted in the review funnel. We cannot see whether someone posts on Google or Tripadvisor, so the reminder is not sent to travellers who already clicked through. SMS, WhatsApp and automations use the same Google or Tripadvisor link when you pick one of those.
+
 ## Choose what goes live automatically
 
 Under **Publishing**, pick one:
