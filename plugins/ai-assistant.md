@@ -31,6 +31,32 @@ Optionally, the website assistant answers your website chat instantly from your 
 
 Select a draft button and, if you like, add a note under **Anything to include?** (for example "offer the 14 March departure"), then **Write draft**. Drafts use your tour details and real dates. You edit the draft before anything is sent or saved.
 
+**Ask, from anywhere in the console**
+
+**Ask AI** in the top bar (or ⌘J / Ctrl+J) answers questions about your business from its live data, as you and within your role. Every amount and date in an answer comes from your data. When you ask it to do something, it prepares the change as a card you approve.
+
+- **Do it with AI** (the sparkle beside items in **Needs your attention** on the dashboard): Ask looks the records up and prepares the work as cards to approve. This covers overdue and due balances (payment links), enquiries waiting or due a follow-up (replies), booking requests (availability), travellers missing details (a message), a guide who declined (who is free) and reviews (replies). Items that need your judgement, such as a failed refund or a payment that didn't match, have no button.
+- **Explain this** (dashboard chart): what made up your revenue or bookings, what changed against the period before, and one thing to do next.
+- **Today's focus**: the first line of the morning brief heads **Needs your attention** all day.
+- **Search falls through to Ask**: in ⌘K search, the last result is **Ask: “…”**.
+- **Speak instead of typing**: the microphone in Ask turns speech into text in your console language. Check the text, then send.
+
+**Ask on WhatsApp**
+
+When WhatsApp Business is connected, each team member can link their own phone:
+
+1. In Ask, open **Ask from your phone on WhatsApp**.
+2. Select **Link my phone**.
+3. Send the code shown to your business's WhatsApp number.
+
+After that, messages from your phone go to Ask, not the Inbox. Ask answers as you, with your role.
+
+- Changes Ask prepares arrive numbered. Reply **YES** (or the number) to approve, **ALL** for all of them, or **NO** to skip.
+- Only everyday changes can be approved from a phone: replies, payment links, notes and messages to travellers. Money, publishing, plugins and settings are approved in the console.
+- **BRIEF** sends today's brief, **HELP** lists what it can do, and **UNLINK** stops it.
+- Someone who leaves the team is unlinked automatically.
+- It costs nothing on WhatsApp: you write first, so every answer is a reply.
+
 **The website assistant**
 
 With **Answer website chat instantly with AI** on, visitors who open "Message us" on your website get an answer straight away:
@@ -39,6 +65,62 @@ With **Answer website chat instantly with AI** on, visitors who open "Message us
 - The assistant never sees your customers' names, emails or bookings.
 - Changes to bookings, cancellations, refunds, payments and requests for a person always go to your team, as do the topics you list. The visitor is asked for their name and email, and the whole chat lands in the Inbox.
 - When it hands over, the visitor is told when your team is in, based on your chat hours.
+
+## AI agents: the Sales agent (AI agent)
+
+Each agent is its own plugin (**Sales agent (AI agent)**, **Marketing agent (AI agent)**) and needs the AI plugin. There is no separate agents page:
+
+- **Settings** are in the plugin's own drawer (**Plugins › Sales agent › Settings**).
+- **What it prepared** waits in **Ready for you**, with everything else the AI prepared.
+- **What it did and what came of it** shows under the settings in the same drawer.
+
+The Sales agent works toward one result: every enquiry gets a correct first answer fast, and a friendly follow-up until it books or says no.
+
+- **First answers.** A new enquiry gets a reply drafted from your live tours, dates and prices. It shows in the
+  enquiry's reply box and in **Ready for you**.
+  - **Wait for a person to check and send it** (default).
+  - **Send it if nobody answers first**: it goes out after the minutes you choose, unless someone answered first. Once your team has sent 20 of its answers and at least 8 in 10 went out unchanged, the drawer suggests this. It never switches by itself.
+  - With the Inbox taking enquiries, the Inbox's own prepared reply is the first answer, and the agent lists it.
+- **Follow-ups.** An answered enquiry with no reply and no booking gets a short follow-up drafted at 10:00 your time,
+  after the days you choose and at most the number of times you choose. Follow-ups always wait for a person.
+- **Rules and lessons.**
+  - Write your own rules under **Rules it always follows**, one per line, for example "Mention free airport pickup in Kathmandu." The agent follows them in every
+    draft, including Inbox and review replies.
+  - When your team changes a draft a lot, the agent suggests what it learned in **Ready for you › Lessons to check**. It only follows that once a person
+    presses **Keep**. Customer names, dates and prices are never kept as lessons. **What the agents learned** lists everything in use, with **Stop using**.
+- **Most enquiries a day.** Above this, new enquiries wait for your team (60 by default).
+- **What it did.** The drawer shows the last 30 days: drafts written, how many were sent as written, who wrote back and who booked. **Ready for you › What the agents did** lists each run, step by step.
+
+### The Marketing agent (AI agent)
+
+Every Monday at 8:00 your time, the Marketing agent:
+
+1. Finds the departures of the next 5–30 days that are under 40% full.
+2. Prepares the week's marketing for up to three of those tours:
+   - a social post per tour, as a draft in Social media;
+   - one newsletter, as a draft in Email campaigns, with the tours, their dates and a button.
+
+Every link carries a tracked campaign tag (for example `agent-2026-w51`), so Sales insights and the agent's card show
+the bookings they brought. Nothing is posted or sent until your team does it. Without the Social media or Email
+campaigns plugin, the copy waits in **Ready for you** with **Copy**. **Plan this week now** (in the plugin's drawer) makes the week's plan at
+once instead of waiting for Monday (once a week).
+
+### How the agents work and get better
+
+An agent is not a single prompt. It gets a goal and looks things up with the same tools as Ask (your tours, dates,
+seats, policies, Sales insights), decides what to do, and stops when it is done. Drafts it may save itself; every
+other change (a promo code, a tour text) waits in **Ready for you** and runs as the person who approves it.
+
+They also improve on their own, and you see the evidence:
+
+- **They test two ways of working** (for example short or detailed replies) on real enquiries and keep the one that
+  brings more replies and bookings, with the numbers.
+- **Every Monday they review their own results** and write down what works for your business. Strong findings are
+  used at once; the rest wait for you.
+- **They retire a lesson by themselves** when results got worse after it.
+
+Drafts count toward your AI allowance like any other draft. Only people who manage settings can change the agent
+and its rules.
 
 ## Turn it on
 
