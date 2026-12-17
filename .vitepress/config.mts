@@ -200,6 +200,7 @@ const guide: DefaultTheme.SidebarItem[] = [
       { text: 'Reviews', link: '/bookings/reviews' },
       { text: 'Emails', link: '/bookings/emails' },
       { text: 'Reports', link: '/bookings/reports' },
+      { text: 'Sales insights', link: '/bookings/sales-insights' },
     ],
   },
   {

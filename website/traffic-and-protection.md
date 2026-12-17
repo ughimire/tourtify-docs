@@ -15,7 +15,7 @@ Console › Website › Traffic & logs, and Website › Traffic & logs › Prote
 
 | Tab | What it shows |
 |---|---|
-| **Overview** | Visitors (unique per day), page views, requests right now, error rate, blocked or checked requests; a chart per day (per hour for "Today"); top pages, referrers, countries and devices. |
+| **Overview** | Visitors (unique per day), page views, requests right now, error rate, blocked or checked requests; a chart per day (per hour for "Today"); top pages, referrers, countries, devices, exit pages, cities, browsers and operating systems; **How visits go**: engaged visits, bounce rate (one page, under 10 seconds), pages per visit, visit length and how far people read the most-read pages. |
 | **Pages** | Every page with its views (filter by text); slow pages by average time to first byte. |
 | **Errors** | Pages not found that visitors followed (with **Add redirect**), failing pages, booking-system errors, why checkouts failed, failed online payments by provider, and links to the email, webhook and API logs. |
 | **Blocked & bots** | What was blocked, checked or slowed down and why (your rules, Tourtify's, the maintenance page, hotlinked images); the share of people and bots. |
@@ -28,7 +28,8 @@ Choose a period (Today, 7, 30, 90 days or custom dates, within what your plan ke
 Traffic is counted, never recorded per person:
 
 - pages are stored as paths without their query string; private sections (payment links, bookings, the traveller's account, previews, reviews) only as `/pay/*`, `/booking/*` and so on, so no reference or token is kept;
-- referrers are the other website's host name only; countries come from Cloudflare when the site is behind it;
+- referrers are the other website's host name only; countries and cities come from Cloudflare when the site is behind it (cities need its free "Add visitor location headers" setting);
+- how a visit went (pages seen, seconds, how far down each page) is kept in the visitor's browser for the visit only, then sent as totals when they leave;
 - visitors are an approximate distinct count per hour and day of a keyed hash of the day, business, IP address and browser. The hash itself is not stored (it goes into a HyperLogLog counter) and changes every day. Visitors who send **Global Privacy Control** or **Do Not Track** are not counted as visitors at all;
 - no IP address, full user agent, cookie, email address or booking reference is stored.
 
