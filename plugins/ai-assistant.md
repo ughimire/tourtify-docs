@@ -40,6 +40,9 @@ Select a draft button and, if you like, add a note under **Anything to include?*
 - **Today's focus**: the first line of the morning brief heads **Needs your attention** all day.
 - **Search falls through to Ask**: in ⌘K search, the last result is **Ask: “…”**.
 - **Speak instead of typing**: the microphone in Ask turns speech into text in your console language. Check the text, then send.
+- **Fix with AI** (tour editor, **Listing quality**): beside gaps such as a short summary, a missing day-by-day plan or a long SEO title. Ask drafts the fix from what the tour already says and asks you for anything only you know. Photos, the meeting point and the cancellation policy are yours to add.
+- **Fill it with AI** (a departure's menu, when it is under 60% full): a promo code for that date, a post and a message to past travellers, each to approve.
+- **Which plugins do I need?** (Plugins page): up to five plugins that fit how you work, with the reason, and any you have on but don't seem to use.
 
 **Ask on WhatsApp**
 
@@ -47,12 +50,13 @@ When WhatsApp Business is connected, each team member can link their own phone:
 
 1. In Ask, open **Ask from your phone on WhatsApp**.
 2. Select **Link my phone**.
-3. Send the code shown to your business's WhatsApp number.
+3. Send the 8-digit code shown to your business's WhatsApp number within 15 minutes.
 
 After that, messages from your phone go to Ask, not the Inbox. Ask answers as you, with your role.
 
 - Changes Ask prepares arrive numbered. Reply **YES** (or the number) to approve, **ALL** for all of them, or **NO** to skip.
-- Only everyday changes can be approved from a phone: replies, payment links, notes and messages to travellers. Money, publishing, plugins and settings are approved in the console.
+- Only everyday changes can be approved from a phone: a reply, a payment link, notes and drafts. Each change is shown in full before you approve it. Messages to many travellers at once, public replies, money, publishing, plugins and settings are approved in the console.
+- A **YES** counts for 10 minutes after the changes were shown. After that, ask again.
 - **BRIEF** sends today's brief, **HELP** lists what it can do, and **UNLINK** stops it.
 - Someone who leaves the team is unlinked automatically.
 - It costs nothing on WhatsApp: you write first, so every answer is a reply.
@@ -104,6 +108,27 @@ Every link carries a tracked campaign tag (for example `agent-2026-w51`), so Sal
 the bookings they brought. Nothing is posted or sent until your team does it. Without the Social media or Email
 campaigns plugin, the copy waits in **Ready for you** with **Copy**. **Plan this week now** (in the plugin's drawer) makes the week's plan at
 once instead of waiting for Monday (once a week).
+
+### The Reviews agent (AI agent)
+
+Every new review gets a reply drafted in your voice. This covers reviews on your website and reviews imported from Google or other sites.
+
+- The agent reads the review and the tour, and checks earlier reviews for anything that keeps coming up.
+- The reply thanks the traveller by name, answers what they mentioned, and is written in the review's language. It never offers compensation in public.
+- A low rating, or a complaint inside a good review, reaches owners and admins by email at once. The email says what went wrong and suggests a private next step. Choose the rating under **Tell the team at once about reviews of**.
+- Replies wait in **Ready for you**. You can edit one there and select **Post reply**.
+- With **Post replies to 4 and 5-star reviews on its own** on, a reply to a good review is posted 10 minutes after it is drafted, unless your team replied first.
+- Reviews that were already more than 60 days old when they arrived, such as an import of old Google reviews, are left alone.
+- It learns from how your team edits its replies, like the Sales agent.
+
+### The Proposal agent (AI agent)
+
+A tailor-made enquiry, where someone asks for a custom trip, becomes a priced proposal. It needs the Quotes plugin.
+
+- When something a proposal can't do without is missing, the agent drafts one short question for your team to send. That covers roughly when they travel, how many are going, and the comfort level when it changes the price. The question waits on the enquiry and in **Ready for you**.
+- Otherwise it builds the proposal as a draft quote right away: the days, your own tours at your prices and your suppliers' services, and a note of anything it couldn't cover.
+- **Ready for you › Proposals to send** opens the quote. Check it, fill the gaps, and send it from Quotes.
+- While it is on, the Sales agent leaves tailor-made enquiries to it.
 
 ### How the agents work and get better
 
