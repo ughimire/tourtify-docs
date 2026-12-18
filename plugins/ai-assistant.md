@@ -39,6 +39,7 @@ Select a draft button and, if you like, add a note under **Anything to include?*
 - **Explain this** (dashboard chart): what made up your revenue or bookings, what changed against the period before, and one thing to do next.
 - **Today's focus**: the first line of the morning brief heads **Needs your attention** all day.
 - **Search falls through to Ask**: in ⌘K search, the last result is **Ask: “…”**.
+- **Answers from your own text, in any language**: drafts and Ask read your published tours, FAQs, itinerary days, pages, reviews and the replies your team sent. They're found by words, by spelling and by meaning, so a guest asking “Bekomme ich mein Geld zurück?” is matched to your English cancellation policy. Meaning search runs on Tourtify's own server with an open model: your text isn't sent to any AI company for it, whichever AI account you use.
 - **Speak instead of typing**: the microphone in Ask turns speech into text in your console language. Check the text, then send.
 - **Fix with AI** (tour editor, **Listing quality**): beside gaps such as a short summary, a missing day-by-day plan or a long SEO title. Ask drafts the fix from what the tour already says and asks you for anything only you know. Photos, the meeting point and the cancellation policy are yours to add.
 - **Fill it with AI** (a departure's menu, when it is under 60% full): a promo code for that date, a post and a message to past travellers, each to approve.
