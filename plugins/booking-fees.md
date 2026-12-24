@@ -72,6 +72,12 @@ Bookings in a currency that isn't listed (and isn't your main currency) have no 
 Keep **Include the fee in displayed prices** on if you sell to travellers in California or the US. California's SB 478 and the FTC rule on junk fees require advertised prices to include mandatory fees.
 :::
 
+## Fees in other languages
+
+If your website is in more than one language with [Multilingual](./multilingual), the fee form has a box per language under **In other languages (optional)**. Write the fee's name there, for example *Parkgebühr* for German. A box left empty shows the main name.
+
+Travellers see the name in their language at checkout, in their booking emails and on the tour page. Your team sees the main name in the console and on invoices. A booking keeps its fee if your team changes it later, whichever language it was booked in.
+
 ## Good to know
 
 - The fee is calculated with the rest of the price, so it appears in quotes, the checkout total and the amount due.

@@ -56,7 +56,7 @@ Yes. The importer brings WP Travel Engine trips, pages, posts and images with 30
 ## Data and security
 
 ### Who owns my data?
-You do. Export bookings, customers and reports to CSV whenever you like.
+You do. Export bookings, customers and reports to CSV whenever you like. Owners can also download everything at once from **Settings › Privacy › Download all your data**: tours, bookings, customers, payments, invoices, quotes, suppliers, expenses, money and contracts with their signed PDFs. Records from plugins you have switched off are included too.
 
 ### What if Tourtify is down?
 The Today app keeps the next 7 days' departures and traveller lists on your team's phones, and check-ins sync when the connection is back. Every booking is also in your team's booking emails. See [If Tourtify is unreachable](/help/if-tourtify-is-down).

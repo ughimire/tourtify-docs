@@ -69,6 +69,6 @@ Under **Allotments**, enter the rooms or seats a supplier holds for you, with th
 
 ## Bills and pay runs
 
-Record each supplier invoice under **Finance › Payments › Supplier bills** (or **Record the bill** from a supplier booking), with its lines against departures. The value in your currency uses the exchange rate on the bill date; payments keep their own rate, so you see the exchange gain or loss. Tick open bills and choose **Pay run** to pay several at once: download the CSV or, for euro, the SEPA file for your bank, then **Mark paid**. **Ageing** shows what is owed by how late it is.
+Record each supplier invoice under **Finance › Payments › Supplier bills** (or **Record the bill** from a supplier booking), with its lines against departures. The value in your currency uses the exchange rate on the bill date; payments keep their own rate, so you see the exchange gain or loss. Tick open bills and choose **Pay run** to pay several at once: download the CSV or, for euro, the SEPA file for your bank, then **Mark paid**. **Ageing** shows what is owed by how late it is. When bills are in more than one currency, the **Owed to suppliers** tile also lists what you will actually pay in each currency.
 
 When Xero, QuickBooks, Zoho Books, Sage or MYOB is connected, bills and payments are sent as supplier bills: choose the **Supplier bills** account in the mapping. DATEV and Tally files include them too.

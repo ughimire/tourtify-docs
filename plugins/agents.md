@@ -31,6 +31,7 @@ Agents you invite sign in to their own portal with a one-time email link (it wor
 
 - See their commission rate, what they've earned, what's been paid and what they're still owed.
 - Copy their referral link.
+- **Sell on their own website**: they add their website address (up to 3), then copy a script and a **Book now** link for any tour. Travellers book and pay in your booking window without leaving the partner's page, and each booking is credited to the partner with their rate. You see these websites under **Tours › Add to another website**, marked **Added by a partner**, and can remove them there.
 - See upcoming and past bookings, with a **Confirmation PDF** for each.
 - Make a **New booking** for a client: choose the tour, option and date, the travellers, and the client's details. The form shows the **Client price**, **Your commission** and **Net you owe**. The client gets the booking confirmation by email; payment is on the agent's account and you collect it as usual.
 

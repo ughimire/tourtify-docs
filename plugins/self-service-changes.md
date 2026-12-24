@@ -56,6 +56,7 @@ What the traveller is told matches your choice: "What you've paid is refunded to
 
 ## Good to know
 
+- Once someone on the booking has checked in, the traveller can't move or cancel it online any more. Your team still can, from the booking.
 - With **They pay the difference**, dates that cost more show the difference, which the traveller pays from their booking page after moving.
 - A date change moves the booking to another date of the same tour option. To change the tour, travellers contact you.
 - The gift voucher outcome needs the [Gift vouchers](./gift-vouchers) plugin on.
