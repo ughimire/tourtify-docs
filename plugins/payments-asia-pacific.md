@@ -1,6 +1,6 @@
 ---
-title: Payments in Asia Pacific (Xendit, Midtrans, PayMongo, Omise, Red Dot, KOMOJU, Windcave, ABA PayWay, VNPAY)
-description: Take e-wallet, QR, bank and card payments in Southeast Asia and Japan through Xendit, Midtrans, PayMongo, Opn, Red Dot Payment and KOMOJU accounts, cards and wallets in New Zealand, Australia and the Pacific through Windcave, KHQR and cards in Cambodia through ABA PayWay, and VNPAY-QR and cards in Vietnam through VNPAY.
+title: 'Asia-Pacific payments: QRIS, GCash, PromptPay, KHQR and more'
+description: 'One checkout for the wallets and QR payments Asia-Pacific travellers use: QRIS, GCash, PromptPay, KHQR, VNPAY-QR and konbini, via Xendit, KOMOJU and more.'
 ---
 
 # Payments in Asia Pacific <Badge type="info" text="All plans" />
